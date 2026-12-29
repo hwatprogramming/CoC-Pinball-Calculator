@@ -35,6 +35,13 @@ Gold Rush and another event can occur concurrently, so can we also see the stats
 Can I leave out how many cans I want, and it gives me the ideal multiplier to get a certain number of cans (+- a range), like the Raft Race
 calculator?
 
+## 30 Dec 2026, x5 is too much tapping
+
+x5 at 10k pinballs is quite hardcore.
+
+Most of the time I'm comfortable with x20 and x10. Before this repo, if I had a lot, I stuck to x20 even when I could go to x40, but this repo
+tells me x10 is safer.
+
 # Repo summary
 
 [Kept by Claude, built from the entries above. Every line carries the date of the
@@ -54,6 +61,7 @@ before any goals.]
 - Count 400 more pinballs when my trees are full. Built. [30 Dec]
 - Show the other event's token too when Gold Rush and another event are on together. Built. [30 Dec]
 - Leave the amount empty and get the ideal multiplier for landing within a range, like Raft Race. Built. [30 Dec]
+- It should land on x10 or x20 most of the time, that's what I'm comfortable with. x5 with 10k pinballs is too much tapping. [30 Dec]
 
 ## Goals
 

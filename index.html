@@ -846,7 +846,10 @@ var SURE_LEVELS = [
   { id: "dead",   name: "Dead certain",   pct: 99.9, times: "999 times out of 1,000" }
 ];
 var DEFAULT_SURE = "pretty";
-var DEFAULT_CLOSE = 25;             // "How close to the average", in %, for when you leave the amount empty
+// "How close to the average", in %, for when you leave the amount empty. Cans
+// swing more than the rest, so they start wider.
+var DEFAULT_CLOSE_CANS = 50;
+var DEFAULT_CLOSE = 25;
 var LUCK_LEVELS = [                 // chances shown in the two luck cards
   { chance: 1,  often: "1 in 100" }, { chance: 10, often: "1 in 10" }, { chance: 20, often: "1 in 5" },
   { chance: 30, often: "3 in 10" },  { chance: 40, often: "2 in 5" },  { chance: 50, often: "1 in 2" },
@@ -933,7 +936,11 @@ if (typeof document !== "undefined") (function () {
   pinsEl.value = savedText("pins");
   wantEl.value = typeof wants[eventEl.value] === "string" ? wants[eventEl.value] : "";
   treesEl.checked = saved.trees === true;
-  closeEl.value = savedText("close") || String(DEFAULT_CLOSE);
+  var closes = saved.closes && typeof saved.closes === "object" ? saved.closes : {};   // how close, one per event
+  // Older versions kept one number for all events, starting at 25. Keep it if you had changed it.
+  if (!saved.closes && savedText("close") && saved.close !== "25") closes[eventEl.value] = saved.close;
+  function closeFor(id) { return typeof closes[id] === "string" && closes[id] ? closes[id] : String(id === GOLD ? DEFAULT_CLOSE_CANS : DEFAULT_CLOSE); }
+  closeEl.value = closeFor(eventEl.value);
   partyOnEl.checked = saved.partyOn === true;
   stageEl.value = STAGES[saved.stage] ? String(saved.stage) : "0";
   progressEl.value = savedText("progress");
@@ -955,9 +962,10 @@ if (typeof document !== "undefined") (function () {
 
   function save() {
     wants[eventEl.value] = wantEl.value;
+    closes[eventEl.value] = closeEl.value;
     try {
       localStorage.setItem(STORE_KEY, JSON.stringify({
-        event: eventEl.value, other: otherEl.value, pins: pinsEl.value, wants: wants, trees: treesEl.checked, close: closeEl.value, sure: currentSure().id,
+        event: eventEl.value, other: otherEl.value, pins: pinsEl.value, wants: wants, trees: treesEl.checked, closes: closes, sure: currentSure().id,
         partyOn: partyOnEl.checked, stage: Number(stageEl.value), progress: progressEl.value, bar: barEl.value
       }));
     } catch (err) { /* storage off: the page still works, it just won't remember */ }
@@ -1332,7 +1340,9 @@ if (typeof document !== "undefined") (function () {
     fillOther(!otherEl.value ? "" : eventEl.value === GOLD ? lastEvent : GOLD);
     showOther = false;
     wants[lastEvent] = wantEl.value;
+    closes[lastEvent] = closeEl.value;
     lastEvent = eventEl.value;
+    closeEl.value = closeFor(lastEvent);
     wantEl.value = typeof wants[lastEvent] === "string" ? wants[lastEvent] : "";
     viewMult = luckMult = riskMult = 0;
     drawOdds();

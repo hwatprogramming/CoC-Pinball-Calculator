@@ -47,26 +47,25 @@ Everything else gets worked out from these.
 
 - `guess: true` next to a number tags it as a guess at the bottom of the page. For an event or Radish Run, "What to do" says it too.
   Take it out once I've checked it in the game.
-- `DEFAULT_SURE` and `DEFAULT_CLOSE`, a bit further down, are how sure and how close (±25%) it starts at.
+- `DEFAULT_SURE`, a bit further down, is how sure it starts at. `DEFAULT_CLOSE_CANS` (±50%) and `DEFAULT_CLOSE` (±25%, the other events) are
+  how close.
 
 ## Next
 
 [The nearest 3-4 tasks. When I say "continue", start at the first one, and go on to the next by yourself. Take a step out
 when it's done.]
 
-1. **Try.** Everything is built, tested off-screen and online [30 Dec]. I haven't tried it yet. I open the link on my phone, and Claude fixes
-   what I find:
-   - My real numbers, with an amount and with the amount left empty. Do the answers make sense?
-   - "Also on" set to the event that's running next to Gold Rush.
-   - Tatari Party: tick "Count them" and fill in the 3 boxes from the game. The line under them should show the same reward as my phone.
+1. **Try, still going.** Everything is built and online [30 Dec]. I've started trying it on my phone, and Claude fixes what I find.
+   - **Tatari Party:** 1 of the 3 boxes is open. Progress 6 and 110 cakes match my phone. I can't tell yet if it's the 1st or 2nd 500 pinball
+     grand prize. The bar after the 5 captures tells: out of 200 is the 1st, out of 250 is the 2nd. Pick the 2nd till then.
+   - **How close:** cans start at ±50% now, cause ±25% said x5 and that was too much tapping. See if x10 and x20 come up when I'd expect them.
+   - **Not tried yet, or I haven't said:** typing an amount, and "Also on" with the event that's running.
    - After that, tick the goals in the [repo journal](doc/repo-journal.md) that work.
 
 ## Open questions
 
 [Things not decided yet. Remove one once it's answered.]
 
-- Did I already get a 500 pinball grand prize in this Tatari Party? That tells which of two spots I'm on, 17 or 25. Everything else on that
-  screen matched the page.
 - Do I want to type an amount for both events, and get one multiplier for both? Now it picks for the top event only. Claude offered, I
   haven't said.
 - Does "I was scared I'd fall asleep" go in the diary's all-in-one CoC app idea, as the problem? Claude asked, I haven't said.
