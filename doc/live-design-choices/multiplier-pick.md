@@ -10,6 +10,20 @@
 - Multipliers I don't have the pinballs for are left out of the pick, and greyed out in the lists.
 - **Cost:** a pick can be close to the line. 90.2% and 98% both count as sure enough, so the chance is always shown next to it.
 
+## When I leave the amount empty
+
+My words: "can i leave how many cans i want and give me the ideal multipler to get a certain number od cans(+- a range), like raft race cal".
+[30 Dec 2026]
+
+- **Picked:** the highest multiplier that still lands within ±25% of the average, 9 times out of 10. It works like Raft Race's "How close to
+  the average", and the ± is in Settings.
+- **Why ±25% and not Raft Race's ±10%:** cans swing more than rafts, cause Radish Run and the gold cards are rare and pay a lot. With 10,694
+  pinballs even x1 swings ±12%, so ±10% would always say it can't.
+- The other cards show a range instead of a chance. "Pinballs needed" is hidden, cause there's no amount to work it out for.
+- The range leaves out the same share of bad luck and good luck. The ± is how far its further end is from the average.
+- **Cost:** ±25% is a lot for rods, which swing less. It picks x40 for them with the same pinballs.
+- When I type an amount, the ± isn't used, so it's hidden.
+
 ## When nothing is sure enough
 
 - **I want more than the average:** it says it's a gamble at any multiplier. That's goal 2 in the journal.

@@ -8,8 +8,8 @@
 
 - **Almost black lower down, not sea blue all the way.** [My pick, 30 Dec] It's easier on the eyes at night.
   **Rejected:** [sea blue the whole page](../mocks/2026-12-30-1-background-before-after.png), closer to Raft Race but brighter.
-
-**Not decided:** [which row is yellow](../mocks/2026-12-30-2-yellow-row-before-after.png) in "Pinballs needed" when it's a gamble.
+- **Yellow always marks the multiplier it tells me to use**, also in "Pinballs needed" when it's a gamble. [My pick, 30 Dec]
+  **Rejected:** [marking x1 there](../mocks/2026-12-30-2-yellow-row-before-after.png), the fewest pinballs to save up.
 
 ## Order of the cards
 
@@ -20,5 +20,5 @@
 ## Different from Raft Race
 
 - Event, pinballs and amount at the top, instead of only rafts.
-- "How sure" and Tatari Party are folded, cause I won't change them often.
+- Settings (how close and how sure) and Tatari Party are folded, cause I won't change them often.
 - "Chances and payouts" is folded at the bottom, with a tag on every guess.

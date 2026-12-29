@@ -47,21 +47,28 @@ Everything else gets worked out from these.
 
 - `guess: true` next to a number tags it as a guess at the bottom of the page. For an event or Radish Run, "What to do" says it too.
   Take it out once I've checked it in the game.
-- `DEFAULT_SURE`, a bit further down, is how sure it starts at.
+- `DEFAULT_SURE` and `DEFAULT_CLOSE`, a bit further down, are how sure and how close (±25%) it starts at.
 
 ## Next
 
 [The nearest 3-4 tasks. When I say "continue", start at the first one, and go on to the next by yourself. Take a step out
 when it's done.]
 
-1. **Try.** The page is built, tested off-screen and online [30 Dec]. I try it on my phone with my real numbers, and Claude fixes what I find.
+1. **Try.** Everything is built, tested off-screen and online [30 Dec]. I haven't tried it yet. I open the link on my phone, and Claude fixes
+   what I find:
+   - My real numbers, with an amount and with the amount left empty. Do the answers make sense?
+   - "Also on" set to the event that's running next to Gold Rush.
+   - Tatari Party: tick "Count them" and fill in the 3 boxes from the game. The line under them should show the same reward as my phone.
+   - After that, tick the goals in the [repo journal](doc/repo-journal.md) that work.
 
 ## Open questions
 
 [Things not decided yet. Remove one once it's answered.]
 
 - Which Tatari Party reward I'm on, to check the rewards list against the game.
-- Which row is yellow in "Pinballs needed" when it's a gamble. Pictures are in [the look](doc/live-design-choices/look.md).
+- Do I want to type an amount for both events, and get one multiplier for both? Now it picks for the top event only. Claude offered, I
+  haven't said.
+- Does "I was scared I'd fall asleep" go in the diary's all-in-one CoC app idea, as the problem? Claude asked, I haven't said.
 - Which payouts are still guesses: the ones tagged on the page under "Chances and payouts".
 
 ## Offline notes

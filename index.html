@@ -213,6 +213,12 @@
   .party-in .two { margin-top: 12px; }
   .affix { display: flex; align-items: center; gap: 8px; font-family: var(--round); font-weight: 600; font-size: 1.05rem; white-space: nowrap; }
   .affix input { flex: 1; min-width: 0; }
+  .close-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .close-row .label { margin: 0; display: block; }
+  .close-row .affix input { flex: none; width: 4.4em; text-align: right; }
+  #closeRow { margin-bottom: 14px; }
+  .settings legend { padding: 0; margin-bottom: 8px; font-size: 0.9rem; font-weight: 700; }
+  td.rng, .nw { white-space: nowrap; }
 
   .error {
     margin-top: 10px; padding: 8px 12px; border-radius: 10px;
@@ -418,7 +424,7 @@
       </label>
       <label class="field">
         <span class="label"><span id="wantLabel">Energy cans I want</span></span>
-        <input type="text" class="big-in" id="want" inputmode="numeric" autocomplete="off" placeholder="e.g. 3000">
+        <input type="text" class="big-in" id="want" inputmode="numeric" autocomplete="off" placeholder="optional">
       </label>
     </div>
 
@@ -432,9 +438,16 @@
     </label>
 
     <details class="settings" id="settings">
-      <summary>How sure I want to be: <b id="settingsNow"></b></summary>
+      <summary>Settings: <b id="settingsNow"></b></summary>
+      <div id="closeRow">
+        <div class="close-row">
+          <label class="label" for="close">How close to the <span id="avgInLabel"></span>average</label>
+          <span class="affix"><span aria-hidden="true">±</span><input type="text" id="close" inputmode="decimal" autocomplete="off"><span>%</span></span>
+        </div>
+        <span class="hint" id="closeHint"></span>
+      </div>
       <fieldset>
-        <legend class="sr-only">How sure I want to be</legend>
+        <legend>How sure I want to be</legend>
         <div class="sure-grid" id="sureGrid"></div>
       </fieldset>
     </details>
@@ -798,6 +811,14 @@ function atLeast(result, pct) {
   return result.all[Math.min(result.all.length - 1, Math.floor((1 - pct / 100) * result.all.length))];
 }
 
+// Where you land pct% of the time, leaving out the same share of bad luck and
+// good luck. off = how far the further end is from the average, in %.
+function rangeFor(result, pct) {
+  var a = result.all, side = (1 - pct / 100) / 2;
+  var lo = a[Math.floor(side * a.length)], hi = a[Math.min(a.length - 1, Math.ceil((1 - side) * a.length) - 1)];
+  return { lo: lo, hi: hi, off: 100 * Math.max(result.avg - lo, hi - result.avg) / result.avg };
+}
+
 // Pinballs needed to get this many, pct% of the time, at one multiplier.
 // extra = pinballs from full trees, played too but not counted as yours.
 function pinballsNeeded(amount, pct, mult, extra, game, times) {
@@ -824,6 +845,7 @@ var SURE_LEVELS = [
   { id: "dead",   name: "Dead certain",   pct: 99.9, times: "999 times out of 1,000" }
 ];
 var DEFAULT_SURE = "pretty";
+var DEFAULT_CLOSE = 25;             // "How close to the average", in %, for when you leave the amount empty
 var LUCK_LEVELS = [                 // chances shown in the two luck cards
   { chance: 1,  often: "1 in 100" }, { chance: 10, often: "1 in 10" }, { chance: 20, often: "1 in 5" },
   { chance: 30, often: "3 in 10" },  { chance: 40, often: "2 in 5" },  { chance: 50, often: "1 in 2" },
@@ -838,6 +860,7 @@ var STORE_KEY = "pinballCalc.v1";
 function fmt(x) { return Math.round(x).toLocaleString("en-US"); }
 function near(x) { return fmt(x >= 1000 ? Math.round(x / 10) * 10 : x); }          // about this many
 function nearPress(x) { return fmt(x >= 100 ? Math.round(x / 10) * 10 : x); }       // same, for presses
+function over(x) { return fmt(x >= 1000 ? Math.ceil(x / 10) * 10 : Math.ceil(x)); }      // at most this many
 function under(x) { return fmt(x >= 1000 ? Math.floor(x / 10) * 10 : Math.floor(x)); }   // at least this many
 function plural(k, one, many) { return k === 1 ? one : many; }
 function badge(m) { return '<span class="x">x' + m + "</span>"; }
@@ -856,11 +879,23 @@ function readNumber(raw, what, most, tooBig) {
   return { n: n };
 }
 
+// How close to the average, in %.
+function readClose(raw) {
+  var t = raw.replace(/[%±+\s]/g, "").replace(",", ".");
+  if (t === "") return { error: "Type how close to the average you want to land, like " + DEFAULT_CLOSE + "." };
+  var e = Number(t);
+  if (!isFinite(e) || e <= 0) return { error: "How close has to be a number above 0, like " + DEFAULT_CLOSE + "." };
+  return { e: e };
+}
+// Same as with chances: it's compared the way it's shown.
+function shownOff(off) { return off >= 10 ? Math.round(off) : Math.round(off * 10) / 10; }
+function offText(off) { return "±" + shownOff(off) + "%"; }
+
 // ---------- Page ----------
 
 if (typeof document !== "undefined") (function () {
   var $ = function (id) { return document.getElementById(id); };
-  var eventEl = $("event"), otherEl = $("other"), pinsEl = $("pins"), wantEl = $("want"), treesEl = $("trees");
+  var eventEl = $("event"), otherEl = $("other"), pinsEl = $("pins"), wantEl = $("want"), treesEl = $("trees"), closeEl = $("close");
   var partyOnEl = $("partyOn"), stageEl = $("stage"), progressEl = $("progress"), barEl = $("bar");
   var todoEl = $("todo"), needEl = $("need"), getEl = $("get"), miracleEl = $("miracle"), riskEl = $("risk"), tableEl = $("table"), wordsEl = $("words");
 
@@ -897,6 +932,7 @@ if (typeof document !== "undefined") (function () {
   pinsEl.value = savedText("pins");
   wantEl.value = typeof wants[eventEl.value] === "string" ? wants[eventEl.value] : "";
   treesEl.checked = saved.trees === true;
+  closeEl.value = savedText("close") || String(DEFAULT_CLOSE);
   partyOnEl.checked = saved.partyOn === true;
   stageEl.value = STAGES[saved.stage] ? String(saved.stage) : "0";
   progressEl.value = savedText("progress");
@@ -920,7 +956,7 @@ if (typeof document !== "undefined") (function () {
     wants[eventEl.value] = wantEl.value;
     try {
       localStorage.setItem(STORE_KEY, JSON.stringify({
-        event: eventEl.value, other: otherEl.value, pins: pinsEl.value, wants: wants, trees: treesEl.checked, sure: currentSure().id,
+        event: eventEl.value, other: otherEl.value, pins: pinsEl.value, wants: wants, trees: treesEl.checked, close: closeEl.value, sure: currentSure().id,
         partyOn: partyOnEl.checked, stage: Number(stageEl.value), progress: progressEl.value, bar: barEl.value
       }));
     } catch (err) { /* storage off: the page still works, it just won't remember */ }
@@ -974,6 +1010,7 @@ if (typeof document !== "undefined") (function () {
     var want = readNumber(wantEl.value, capital(event.item), MOST_PINBALLS * 100);
     if (pins.n === 0) pins = { error: "With 0 pinballs there's nothing to shoot." };
     if (want.n === 0) want = { empty: true };
+    var close = want.empty ? readClose(closeEl.value) : {};       // only used when there's no amount
 
     // Tatari Party
     var tiers = tiersFor(event, other), party = { on: partyOnEl.checked, tier: 0, cakes: 0 }, stage = Number(stageEl.value);
@@ -997,19 +1034,23 @@ if (typeof document !== "undefined") (function () {
       "</b>. If the game shows something else, check the boxes above.";
 
     $("wantLabel").textContent = capital(event.item) + " I want";
-    $("settingsNow").textContent = level.name + ", " + level.pct + "%";
+    $("settingsNow").textContent = (close.e ? "±" + close.e + "%, " : "") + level.name + (want.empty ? "" : ", " + level.pct + "%");
+    $("closeRow").hidden = !want.empty;
+    $("avgInLabel").textContent = $("closeHint").textContent = "";
 
     pinsEl.setAttribute("aria-invalid", pins.error ? "true" : "false");
     wantEl.setAttribute("aria-invalid", want.error ? "true" : "false");
     progressEl.setAttribute("aria-invalid", party.on && progress.error ? "true" : "false");
     barEl.setAttribute("aria-invalid", party.on && bar.error ? "true" : "false");
-    var errors = [pins.error, want.error].concat(party.on ? [progress.error, bar.error] : []).filter(Boolean);
+    closeEl.setAttribute("aria-invalid", close.error ? "true" : "false");
+    if (close.error) $("settings").open = true;
+    var errors = [pins.error, want.error, close.error].concat(party.on ? [progress.error, bar.error] : []).filter(Boolean);
     $("inputError").hidden = !errors.length;
     $("inputError").textContent = errors.join(" ");
     if (party.on && (progress.error || bar.error)) $("party").open = true;
 
     if (errors.length) { onlyTodo("Fix the box above and the answer shows up here."); return; }
-    if (pins.empty) { onlyTodo("Type how many pinballs you have and how many " + event.item + " you want. This shows which multiplier to use."); return; }
+    if (pins.empty) { onlyTodo("Type how many pinballs you have, and this shows which multiplier to use. If you want a certain number of " + event.item + ", type that too."); return; }
 
     // ----- Play it out, one multiplier at a time -----
     var extra = treesEl.checked ? FULL_TREES : 0;
@@ -1022,7 +1063,7 @@ if (typeof document !== "undefined") (function () {
         row.chance = want.n ? chanceOf(row.r, want.n) : 0;
       };
     }), id, function () {
-      draw({ id: id, event: event, other: other, level: level, n: pins.n, extra: extra, want: want.n || 0, party: party.on, rows: rows, game: game, gameKey: gameKey });
+      draw({ id: id, event: event, other: other, level: level, n: pins.n, extra: extra, want: want.n || 0, close: close.e, party: party.on, rows: rows, game: game, gameKey: gameKey });
     });
   }
 
@@ -1032,56 +1073,76 @@ if (typeof document !== "undefined") (function () {
     var can = rows.filter(function (r) { return r.ok; });
     var avg = can[0].r.avg;                          // same at every multiplier, x1 has the least noise
     var best = null, top = can[0];
-    can.forEach(function (r) { if (want && shown(r.chance) >= level.pct) best = r; });
-    can.forEach(function (r) { if (r.chance > top.chance) top = r; });
-    can.forEach(function (r) { if (r.chance >= top.chance - 1) top = r; });   // as good as the best, but faster
+    // With an amount: the chance of getting it has to be high enough. Without
+    // one: it has to land close enough to the average.
+    can.forEach(function (r) {
+      r.range = rangeFor(r.r, level.pct);
+      r.good = want ? shown(r.chance) >= level.pct : shownOff(r.range.off) <= d.close;
+      if (r.good) best = r;
+    });
+    if (want) {
+      can.forEach(function (r) { if (r.chance > top.chance) top = r; });
+      can.forEach(function (r) { if (r.chance >= top.chance - 1) top = r; });   // as good as the best, but faster
+    }
     var use = best || top;
 
-    // 1. What to do
+    var closeTxt = "±" + d.close + "%";
+    function between(range) { return 'between <strong class="nw">' + under(range.lo) + '</strong> and <strong class="nw">' + over(range.hi) + "</strong>"; }
     if (!want) {
-      onlyTodo("You'd get about <b>" + near(avg) + " " + items + "</b>" + (other ? " and <b>" + near(can[0].r.also.avg) + " " + other.item + "</b>" : "") +
-        " on average. Type how many " + items + " you want, and this shows which multiplier to use.");
-    } else {
-      var html = '<h2>What to do</h2><div class="todo-body">';
-      if (!best) {
-        html += '<p class="gamble">' + (want > avg
-          ? "<b>This is a gamble.</b> " + fmt(want) + " is more than the " + near(avg) + " you'd get on average, so no multiplier gets there " + level.times + "."
-          : "<b>Not that sure.</b> No multiplier gets you " + fmt(want) + ", " + level.times + ".") + "</p>";
-      }
-      html += '<ol class="steps"><li class="lead-step"><span class="first">Use ' + badge(use.m) + '</span><span class="press">Press about ' + pressText(use) + ".</span>" +
-        '<span class="why">' + (best
-          ? "Why x" + use.m + "? It's the fastest one that still gets you " + fmt(want) + " " + items + ", " + level.times + "."
-          : "Why x" + use.m + "? It has the best chance of " + fmt(want) + ", and it's still only " + chanceText(use.chance) + ".") + "</span></li>";
-      if (d.extra) {
-        html += "<li>When you're down to " + (TREE_LIMIT - 1) + " pinballs or less, collect your full trees. That's " + FULL_TREES + " more to play.</li>";
-      }
-      if (use.m > 1) html += "<li>When you have less than " + use.m + " left, step down and use up the rest.</li>";
-      html += '<li class="land-step"><span class="ls">That\'s a <strong>' + chanceText(use.chance) + "</strong> chance of " + fmt(want) + " or more.</span>" +
-        '<span class="ls">' + capital(level.times) + " you'll get at least <strong>" + under(atLeast(use.r, level.pct)) + "</strong>.</span>" +
-        '<span class="ls">The average is about <strong>' + near(avg) + "</strong>.</span>" +
-        (other ? '<span class="ls also">You\'d also get at least <strong>' + under(atLeast(use.r.also, level.pct)) + "</strong> " + other.item + ", about <strong>" +
-          near(can[0].r.also.avg) + "</strong> on average.</span>" : "") + "</li></ol>";
-      if (!best) html += '<p class="note" id="needLine"></p>';
-      html += '<ul class="rules">';
-      if (use.needs > use.m) {
-        html += "<li><strong>Don't switch down early.</strong> Under " + fmt(use.needs) + " pinballs you can't go back up to x" + use.m + " till you have enough again.</li>";
-      }
-      html += "<li><strong>Don't raise the multiplier after bad shots.</strong> Each shot is random on its own, so bad luck doesn't make a good one more likely.</li>";
-      [event, other].forEach(function (e) {
-        if (e && e.guess) html += "<li><strong>" + (e === event ? "Part of this" : "The " + e.item + " part") + " is a guess.</strong> The " + e.chance + "% chance and the " +
-          fmt(e.pays) + " " + plural(e.pays, e.one, e.item) + " a hit at x1 aren't checked in the game yet.</li>";
-      });
-      if (event.id === GOLD || other && other.id === GOLD) {
-        var radish = CAN_EXTRAS.filter(function (o) { return o.name === "Radish Run"; })[0];
-        html += "<li><strong>Play every Radish Run.</strong> These numbers count on it" +
-          (radish && radish.guess ? ", at " + radish.pays + " cans each at x1. That's a guess from 6 runs." : ".") + "</li>";
-      }
-      if (d.party && STAGES_GUESS) html += "<li><strong>Tatari Party rewards are counted.</strong> They're from other players' sites, not checked in the game yet.</li>";
-      if (!d.party) html += "<li><strong>Tatari Party rewards aren't counted.</strong> Turn them on above if it's running.</li>";
-      html += "</ul></div>";
-      todoEl.className = "card todo";
-      todoEl.innerHTML = html;
+      $("avgInLabel").textContent = near(avg) + " ";
+      $("closeHint").textContent = closeTxt + " means landing between " + near(Math.max(0, avg * (1 - d.close / 100))) + " and " + near(avg * (1 + d.close / 100)) + ".";
     }
+
+    // 1. What to do
+    var html = '<h2>What to do</h2><div class="todo-body">';
+    if (!best) {
+      html += '<p class="gamble">' + (!want
+        ? "<b>Can't be that sure.</b> x1 is the steadiest, and even that swings " + offText(use.range.off) + ". You asked for " + closeTxt + "."
+        : want > avg
+        ? "<b>This is a gamble.</b> " + fmt(want) + " is more than the " + near(avg) + " you'd get on average, so no multiplier gets there " + level.times + "."
+        : "<b>Not that sure.</b> No multiplier gets you " + fmt(want) + ", " + level.times + ".") + "</p>";
+    }
+    html += '<ol class="steps"><li class="lead-step"><span class="first">Use ' + badge(use.m) + '</span><span class="press">Press about ' + pressText(use) + ".</span>" +
+      '<span class="why">' + (!want
+        ? (best ? "Why x" + use.m + "? It's the fastest one that still lands within " + d.close + "% of the average, " + level.times + "."
+                : "Why x1? Every other one swings more.")
+        : best
+        ? "Why x" + use.m + "? It's the fastest one that still gets you " + fmt(want) + " " + items + ", " + level.times + "."
+        : "Why x" + use.m + "? It has the best chance of " + fmt(want) + ", and it's still only " + chanceText(use.chance) + ".") + "</span></li>";
+    if (d.extra) {
+      html += "<li>When you're down to " + (TREE_LIMIT - 1) + " pinballs or less, collect your full trees. That's " + FULL_TREES + " more to play.</li>";
+    }
+    if (use.m > 1) html += "<li>When you have less than " + use.m + " left, step down and use up the rest.</li>";
+    if (!want) {
+      html += '<li class="land-step"><span class="ls">That\'s about <strong>' + near(avg) + "</strong> " + items + " on average.</span>" +
+        '<span class="ls">' + capital(level.times) + " you'll land</span>" + '<span class="ls">' + between(use.range) + ".</span>" +
+        (other ? '<span class="ls also">You\'d also get about <strong>' + near(can[0].r.also.avg) + "</strong> " + other.item + ", " +
+          between(rangeFor(use.r.also, level.pct)) + ".</span>" : "") + "</li></ol>";
+    } else html += '<li class="land-step"><span class="ls">That\'s a <strong>' + chanceText(use.chance) + "</strong> chance of " + fmt(want) + " or more.</span>" +
+      '<span class="ls">' + capital(level.times) + " you'll get at least <strong>" + under(atLeast(use.r, level.pct)) + "</strong>.</span>" +
+      '<span class="ls">The average is about <strong>' + near(avg) + "</strong>.</span>" +
+      (other ? '<span class="ls also">You\'d also get at least <strong>' + under(atLeast(use.r.also, level.pct)) + "</strong> " + other.item + ", about <strong>" +
+        near(can[0].r.also.avg) + "</strong> on average.</span>" : "") + "</li></ol>";
+    if (want && !best) html += '<p class="note" id="needLine"></p>';
+    html += '<ul class="rules">';
+    if (use.needs > use.m) {
+      html += "<li><strong>Don't switch down early.</strong> Under " + fmt(use.needs) + " pinballs you can't go back up to x" + use.m + " till you have enough again.</li>";
+    }
+    html += "<li><strong>Don't raise the multiplier after bad shots.</strong> Each shot is random on its own, so bad luck doesn't make a good one more likely.</li>";
+    [event, other].forEach(function (e) {
+      if (e && e.guess) html += "<li><strong>" + (e === event ? "Part of this" : "The " + e.item + " part") + " is a guess.</strong> The " + e.chance + "% chance and the " +
+        fmt(e.pays) + " " + plural(e.pays, e.one, e.item) + " a hit at x1 aren't checked in the game yet.</li>";
+    });
+    if (event.id === GOLD || other && other.id === GOLD) {
+      var radish = CAN_EXTRAS.filter(function (o) { return o.name === "Radish Run"; })[0];
+      html += "<li><strong>Play every Radish Run.</strong> These numbers count on it" +
+        (radish && radish.guess ? ", at " + radish.pays + " cans each at x1. That's a guess from 6 runs." : ".") + "</li>";
+    }
+    if (d.party && STAGES_GUESS) html += "<li><strong>Tatari Party rewards are counted.</strong> They're from other players' sites, not checked in the game yet.</li>";
+    if (!d.party) html += "<li><strong>Tatari Party rewards aren't counted.</strong> Turn them on above if it's running.</li>";
+    html += "</ul></div>";
+    todoEl.className = "card todo";
+    todoEl.innerHTML = html;
 
     var counted = d.extra && d.party ? ", full trees and Tatari Party rewards" : d.extra ? " and full trees" : d.party ? " and Tatari Party rewards" : "";
 
@@ -1096,19 +1157,26 @@ if (typeof document !== "undefined") (function () {
       }).join("") + "</div>";
     }
 
+    function rangeCells(range) {
+      return '<td class="num rng">' + under(range.lo) + " – " + over(range.hi) + '</td><td class="num">' + offText(range.off) + "</td>";
+    }
+
     // 2. What you'll get, at the multiplier picked with the buttons
-    var view = can.filter(function (r) { return r.m === viewMult; })[0] || (want ? use : can[0]);
+    var view = can.filter(function (r) { return r.m === viewMult; })[0] || use;
+    var vRange = rangeFor(s(view), level.pct);
     getEl.innerHTML = "<h2>What you'll get</h2>" + itemButtons("getItem") +
       '<p class="avg"><span class="big">' + near(sAvg) + '</span><span class="muted">' + sItems + " on average, same at every multiplier</span></p>" +
       '<div class="get-box"><p class="get-line">With <b>' + fmt(d.n) + " " + plural(d.n, "pinball", "pinballs") + "</b>" +
-        counted + ", playing at " + badge(view.m) + ", you're <b>" + level.pct + "% sure</b> to get at least</p>" +
-        '<p class="get-range">' + under(atLeast(s(view), level.pct)) + ' <span class="unit">' + sItems + "</span></p></div>" +
+        counted + ", playing at " + badge(view.m) + ", you're <b>" + level.pct + "% sure</b> to get " + (want ? "at least" : "between") + "</p>" +
+        '<p class="get-range">' + (want ? under(atLeast(s(view), level.pct))
+          : '<span class="nw">' + under(vRange.lo) + '</span> <span class="unit">and</span> <span class="nw">' + over(vRange.hi) + "</span>") +
+        ' <span class="unit">' + sItems + "</span></p></div>" +
       multButtons("viewMult", "Multiplier to show", rows, view) +
       '<p class="get-plan">You\'d press about ' + pressText(view) + ", with the pinballs you win back.</p>" +
-      '<table><thead><tr><th>How sure</th><th class="num">At least</th></tr></thead><tbody>' +
+      '<table><thead><tr><th>How sure</th>' + (want ? '<th class="num">At least</th>' : '<th class="num">Range</th><th class="num">±</th>') + "</tr></thead><tbody>" +
       SURE_LEVELS.map(function (l) {
         return "<tr" + (l.id === level.id ? ' class="picked"' : "") + "><td>" + l.name + ' <span class="muted small">' + l.pct +
-          '%</span></td><td class="num">' + under(atLeast(s(view), l.pct)) + "</td></tr>";
+          "%</span></td>" + (want ? '<td class="num">' + under(atLeast(s(view), l.pct)) + "</td>" : rangeCells(rangeFor(s(view), l.pct))) + "</tr>";
       }).join("") + "</tbody></table>";
 
     // 3. Chasing a miracle, and Being responsible?
@@ -1149,37 +1217,41 @@ if (typeof document !== "undefined") (function () {
     });
 
     getEl.hidden = miracleEl.hidden = riskEl.hidden = false;
-    needEl.hidden = tableEl.hidden = wordsEl.hidden = !want;
-    if (!want) return;
+    tableEl.hidden = wordsEl.hidden = false;
+    needEl.hidden = !want;
 
     // 4. Each multiplier
     tableEl.innerHTML = "<h2>Each multiplier</h2>" +
-      '<p class="sub">Chance is for ' + fmt(want) + " or more. At least is what you'd get " + level.times + ".</p>" +
-      '<table><thead><tr><th>Use</th><th class="num">Presses</th><th class="num">Chance</th><th class="num">At least</th></tr></thead><tbody>' +
+      '<p class="sub">' + (want ? "Chance is for " + fmt(want) + " or more. At least is what you'd get " + level.times + "."
+                                : "Range is where you'd land " + level.times + ".") + "</p>" +
+      '<table><thead><tr><th>Use</th><th class="num">Presses</th>' + (want ? '<th class="num">Chance</th><th class="num">At least</th>' : '<th class="num">Range</th><th class="num">±</th>') + "</tr></thead><tbody>" +
       rows.map(function (r) {
         if (!r.ok) return '<tr class="short"><td>' + badge(r.m) + '</td><td colspan="3" class="num">needs ' + fmt(r.needs) + " pinballs</td></tr>";
         return "<tr" + (r === use ? ' class="best"' : "") + "><td>" + badge(r.m) + (r === use ? '<span class="sr-only"> (what to use)</span>' : "") +
-          '</td><td class="num">' + nearPress(r.r.shots) + '</td><td class="num">' + chanceText(r.chance) + '</td><td class="num">' + under(atLeast(r.r, level.pct)) + "</td></tr>";
+          '</td><td class="num">' + nearPress(r.r.shots) + "</td>" +
+          (want ? '<td class="num">' + chanceText(r.chance) + '</td><td class="num">' + under(atLeast(r.r, level.pct)) + "</td>" : rangeCells(r.range)) + "</tr>";
       }).join("") + "</tbody></table>";
 
     // 5. Plain words
     function landItem(r) {
-      return "<li" + (r === use ? ' class="pick"' : "") + ">" + badge(r.m) + "<span>at least " + under(atLeast(r.r, level.pct)) + '</span><span class="end' +
-        (shown(r.chance) >= level.pct ? " ok" : "") + '">' + chanceText(r.chance) + "</span></li>";
+      return "<li" + (r === use ? ' class="pick"' : "") + ">" + badge(r.m) + "<span>" + (want ? "at least " + under(atLeast(r.r, level.pct)) : under(r.range.lo) + " to " + over(r.range.hi)) + '</span><span class="end' +
+        (r.good ? " ok" : "") + '">' + (want ? chanceText(r.chance) : offText(r.range.off)) + "</span></li>";
     }
-    var okRows = can.filter(function (r) { return shown(r.chance) >= level.pct; });
-    var riskyRows = can.filter(function (r) { return shown(r.chance) < level.pct; });
+    var okRows = can.filter(function (r) { return r.good; });
+    var riskyRows = can.filter(function (r) { return !r.good; });
     var shortRows = rows.filter(function (r) { return !r.ok; });
     wordsEl.innerHTML = "<h2>In plain words</h2>" +
       "<p>" + fmt(d.n) + " " + plural(d.n, "pinball", "pinballs") + counted + " " + (d.n === 1 && !counted ? "gets" : "get") + " you about <b>" + near(avg) + "</b> " + items + (other ? " and <b>" + near(can[0].r.also.avg) + "</b> " + other.item : "") +
       " on average, whatever multiplier you use. A higher multiplier only finishes faster and swings more.</p>" +
-      "<p>" + (best ? "To get " + fmt(want) + ", " + level.times + ', the highest multiplier you can use is <span class="nw">' + badge(best.m) + ".</span>"
+      "<p>" + (!want ? (best ? "To stay within " + closeTxt + " of the average, " + level.times + ', the highest multiplier you can use is <span class="nw">' + badge(best.m) + ".</span>"
+                             : "Even at x1 you can't be that sure of landing within " + closeTxt + ". At x1 it's " + offText(can[0].range.off) + ".")
+              : best ? "To get " + fmt(want) + ", " + level.times + ', the highest multiplier you can use is <span class="nw">' + badge(best.m) + ".</span>"
                     : "No multiplier gets you " + fmt(want) + ", " + level.times + ".") + "</p>" +
-      (okRows.length ? '<p class="group ok"><span class="dot" aria-hidden="true"></span>Sure enough: ' + level.pct + '% or more</p><ul class="land">' + okRows.map(landItem).join("") + "</ul>" : "") +
-      (riskyRows.length ? '<p class="group"><span class="dot" aria-hidden="true"></span>Too risky: under ' + level.pct + '%</p><ul class="land">' + riskyRows.map(landItem).join("") + "</ul>" : "") +
+      (okRows.length ? '<p class="group ok"><span class="dot" aria-hidden="true"></span>' + (want ? "Sure enough: " + level.pct + "% or more" : "Steady enough: within " + closeTxt) + '</p><ul class="land">' + okRows.map(landItem).join("") + "</ul>" : "") +
+      (riskyRows.length ? '<p class="group"><span class="dot" aria-hidden="true"></span>' + (want ? "Too risky: under " + level.pct + "%" : "Too swingy: over " + closeTxt) + '</p><ul class="land">' + riskyRows.map(landItem).join("") + "</ul>" : "") +
       (shortRows.length ? '<p class="table-note">Not enough pinballs to pick ' + shortRows.map(function (r) { return "x" + r.m; }).join(", ") + ".</p>" : "");
 
-    drawNeeded(d, use);
+    if (want) drawNeeded(d, use);
   }
 
   // 6. Pinballs needed, filled in one line at a time
@@ -1247,7 +1319,7 @@ if (typeof document !== "undefined") (function () {
   // ----- Listening -----
   var waiting = 0;
   function soon() { clearTimeout(waiting); waiting = setTimeout(render, 150); }
-  [pinsEl, wantEl, progressEl, barEl].forEach(function (el) { el.addEventListener("input", soon); });
+  [pinsEl, wantEl, closeEl, progressEl, barEl].forEach(function (el) { el.addEventListener("input", soon); });
   [treesEl, partyOnEl].concat([].slice.call(document.querySelectorAll('input[name="sure"]'))).forEach(function (el) { el.addEventListener("change", render); });
   stageEl.addEventListener("change", function () { progressEl.value = ""; barEl.value = ""; render(); });
   var lastEvent = eventEl.value;

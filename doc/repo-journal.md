@@ -13,6 +13,28 @@ When I want to reliably get an amount of energy cans, what multiplier do I use?
 There's an event from the middle slot that all sources don't mention that gives cans. Rewards from Radish Run are variable. I think the
 base is 600 - 200 = 400? With 50 extra per radish found.
 
+## 30 Dec 2026, Maximising for a certain event
+
+It's mainly for me. I calculate pinballs so that I maximise for a certain event. I want it to be the same as the Raft Race calculator in
+terms of the hosting.
+
+If I spend all my pinballs while my trees are full, that's an additional 400.
+
+## 30 Dec 2026, The look
+
+Same as Raft Race but dark theme.
+
+I prefer it almost black from about the third card down. Easier on the eyes at night. Leave the yellow row as it is.
+
+## 30 Dec 2026, Two events at the same time
+
+Gold Rush and another event can occur concurrently, so can we also see the stats for the other event token?
+
+## 30 Dec 2026, No amount, only a range
+
+Can I leave out how many cans I want, and it gives me the ideal multiplier to get a certain number of cans (+- a range), like the Raft Race
+calculator?
+
 # Repo summary
 
 [Kept by Claude, built from the entries above. Every line carries the date of the
@@ -24,10 +46,14 @@ entry it came from, e.g. `[6 Oct]`, so the reasoning is one jump away.]
 before any goals.]
 
 - I don't know which multiplier to use when I want to reliably get an amount of energy cans. [29 Dec]
+- I work out my pinballs by myself to get the most for a certain event. [30 Dec]
 
 ## Ideas and features
 
 - Count Radish Run's cans too, other sources leave it out. It pays 400 at x10, plus 50 per radish. [29 Dec]
+- Count 400 more pinballs when my trees are full. Built. [30 Dec]
+- Show the other event's token too when Gold Rush and another event are on together. Built. [30 Dec]
+- Leave the amount empty and get the ideal multiplier for landing within a range, like Raft Race. Built. [30 Dec]
 
 ## Goals
 
@@ -52,5 +78,7 @@ date and why, never gets deleted. I say when the app is done, with `/project-don
 ## Look
 
 "same as raft race but dark theme" [30 Dec 2026]
+
+Almost black lower down, cause it's easier on the eyes at night. [30 Dec 2026]
 
 How that turned out is in [the look](live-design-choices/look.md).
