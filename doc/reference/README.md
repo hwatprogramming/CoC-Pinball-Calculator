@@ -13,10 +13,16 @@ mention the filename in CLAUDE.md wherever it's used as a target.
 
 - [notes-from-the-diary.md](notes-from-the-diary.md): everything talked through before this repo was made.
 - [2026-12-29-star-slot-chances.jpg](2026-12-29-star-slot-chances.jpg): my phone, what the star slot opens and how often. Radish Run is 13.79%.
+- [2026-12-29-card-slot-chances.jpg](2026-12-29-card-slot-chances.jpg): my phone, what the card slot gives and how often. Drink Cards are
+  7.98% (purple) and 1.99% (gold).
+- [2026-12-30-gold-rush-shop.jpg](2026-12-30-gold-rush-shop.jpg): my phone, what merit buys in the Gold Rush Tournament shop.
+- [pinball-hoarding.md](pinball-hoarding.md): how I save up pinballs past the 420 limit, and which events still allow it.
 
 ## Links
 
 [Videos, sites and docs worth coming back to, one per line with a note on why.]
 
 - [Artiar, Radish Run on the test server](https://www.youtube.com/watch?v=iPIzxwTn5Dk&t=251s): two full runs, and what they paid.
+- [Clash of Critters Reward Calculator](https://adj-acent.github.io/ClashOfCritterResourceCalculator/), another player's: cakes, tiers and cans
+  from my pinballs. No multiplier advice, no Radish Run. Details are in the notes.
 - The wiki pages are at the bottom of the notes.

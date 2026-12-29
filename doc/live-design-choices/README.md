@@ -9,6 +9,12 @@ user tried and rejected.
 
 | File | Covers |
 |---|---|
+| [multiplier-pick.md](multiplier-pick.md) | Which multiplier it tells me to use, and when it says it's a gamble |
+| [how-it-works-out-chances.md](how-it-works-out-chances.md) | Playing the pinballs 10,000 times, and what gets counted |
+| [tatari-party.md](tatari-party.md) | The reward tiers, and why they're off till I tick them |
+| [two-events.md](two-events.md) | Gold Rush and another event at the same time |
+| [pinballs-needed.md](pinballs-needed.md) | How many pinballs an amount needs at each multiplier |
+| [look.md](look.md) | Raft Race in dark, and the order of the cards |
 
 ## Writing a new one
 

@@ -34,8 +34,16 @@ before any goals.]
 [Checkboxes. Each goal says which problem it solves. A goal I drop moves to Rejected with the
 date and why, never gets deleted. I say when the app is done, with `/project-done`.]
 
-1. [ ] Tells me which multiplier to use for the amount of cans I want. (solves: not knowing which one is reliable) [29 Dec, written by
-   Claude from my words, I haven't said it's right yet]
+[Written by Claude from my words, 29 and 30 Dec. I went through them 30 Dec, and made 5 a real goal, not an extra.]
+
+1. [ ] Tells me the highest multiplier that gets me the cans I want, at how sure I want to be. (solves: not knowing which one is reliable)
+2. [ ] Says it plainly when I want more than the average, cause then it's a gamble at any multiplier. (solves: same)
+3. [ ] Counts everything that gives cans: can slot, Radish Run, drink cards, Tatari Party tiers, pinballs won back and full trees. (solves:
+   other calculators leave some out, so their numbers are too low)
+4. [ ] Tells me how many pinballs I need for an amount. (solves: knowing if I have enough saved up)
+5. [ ] Does the same for the other events, like rods, rafts and pickaxes. I pick the event first. (solves: "i calcualte pinballs so that i
+   maximise for a certain event")
+6. [ ] I can change the odds myself in one table, and open it on my phone from a link. (solves: the odds change with game updates)
 
 ## Rejected
 
@@ -43,4 +51,6 @@ date and why, never gets deleted. I say when the app is done, with `/project-don
 
 ## Look
 
-[Layout, font, colours, and why they were picked.]
+"same as raft race but dark theme" [30 Dec 2026]
+
+How that turned out is in [the look](live-design-choices/look.md).
