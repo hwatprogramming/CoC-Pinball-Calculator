@@ -16,6 +16,8 @@ mention the filename in CLAUDE.md wherever it's used as a target.
 - [2026-12-29-card-slot-chances.jpg](2026-12-29-card-slot-chances.jpg): my phone, what the card slot gives and how often. Drink Cards are
   7.98% (purple) and 1.99% (gold).
 - [2026-12-30-gold-rush-shop.jpg](2026-12-30-gold-rush-shop.jpg): my phone, what merit buys in the Gold Rush Tournament shop.
+- [2026-12-30-grand-prize.jpg](2026-12-30-grand-prize.jpg): my phone, the Tatari Party screen. Grand Prize Progress 6/8 to 500 pinballs, and
+  110/220 cakes for 5 captures.
 - [pinball-hoarding.md](pinball-hoarding.md): how I save up pinballs past the 420 limit, and which events still allow it.
 
 ## Links

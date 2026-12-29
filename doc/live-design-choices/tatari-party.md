@@ -10,6 +10,8 @@
 ## How I tell it where I am
 
 - **Picked:** the next grand prize, Grand Prize Progress and the cakes on the bar, cause those are what the game shows.
+- **The names match the game's screen**, cause I didn't get how the grand prize works. [30 Dec] The 500 pinball one comes up twice with the same
+  numbers, so the page says how to tell which one it is.
 - **Rejected:** typing the reward's number from 1 to 150. The game doesn't show it.
 - It reads back the reward I'm on, like "220 cakes, which gives 5 captures", so I can compare it with my phone.
 
@@ -17,4 +19,4 @@
 
 - [Another player's Reward Calculator](https://adj-acent.github.io/ClashOfCritterResourceCalculator/) and
   [TataDex](https://tatadex.org/events/rewards/?activity=pinball) have the same 150 rewards. Only the numbers are used, none of their code.
-- **Cost:** I haven't checked them in the game yet. Fertilizer and bullet coins can be about 2% off on 11 of them.
+- **Cost:** only one spot is checked in the game, 6/8 to 500 pinballs, and it was right. Fertilizer and bullet coins can be about 2% off on 11 of them.

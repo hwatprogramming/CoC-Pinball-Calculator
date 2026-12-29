@@ -65,7 +65,8 @@ when it's done.]
 
 [Things not decided yet. Remove one once it's answered.]
 
-- Which Tatari Party reward I'm on, to check the rewards list against the game.
+- Did I already get a 500 pinball grand prize in this Tatari Party? That tells which of two spots I'm on, 17 or 25. Everything else on that
+  screen matched the page.
 - Do I want to type an amount for both events, and get one multiplier for both? Now it picks for the top event only. Claude offered, I
   haven't said.
 - Does "I was scared I'd fall asleep" go in the diary's all-in-one CoC app idea, as the problem? Claude asked, I haven't said.

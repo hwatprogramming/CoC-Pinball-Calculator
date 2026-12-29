@@ -464,8 +464,9 @@
       <span class="hint">Cakes unlock rewards while you play, and some are <span id="partyItem"></span>. It's the same for Rebuild and Mad Invention.</span>
       <div class="party-in" id="partyIn" hidden>
         <label class="field">
-          <span class="label">Next grand prize</span>
+          <span class="label">Grand prize, the big picture</span>
           <select id="stage"></select>
+          <span class="hint" id="stageHint" hidden></span>
         </label>
         <div class="two">
           <label class="field">
@@ -919,7 +920,7 @@ if (typeof document !== "undefined") (function () {
   stageEl.innerHTML = STAGES.map(function (s, i) {
     var last = s[s.length - 1], name = fmt(last[2]) + " " + last[1] + ", x/" + stageSize(i);
     function same(j) { var o = STAGES[j]; return !!o && o[o.length - 1][1] === last[1] && o[o.length - 1][2] === last[2] && stageSize(j) === stageSize(i); }
-    return '<option value="' + i + '">' + name + (same(i + 1) ? " (the first one)" : same(i - 1) ? " (the second one)" : "") + "</option>";
+    return '<option value="' + i + '">' + name + (same(i + 1) ? " (1st time)" : same(i - 1) ? " (2nd time)" : "") + "</option>";
   }).join("");
 
   // ----- Last visit -----
@@ -1027,6 +1028,9 @@ if (typeof document !== "undefined") (function () {
     var side = event.id !== GOLD ? event : other;    // the one that isn't Gold Rush, if any
     $("progressOf").textContent = "/ " + stageSize(stage);
     $("barOf").textContent = "/ " + fmt(tier.cost);
+    var prize = STAGES[stage][STAGES[stage].length - 1], twin = /time\)/.test(stageEl.options[stage].text);
+    $("stageHint").hidden = !twin;
+    $("stageHint").textContent = "This one comes up twice. Pick the 2nd time if you already got " + fmt(prize[2]) + " " + prize[1] + " as a grand prize in this event.";
     $("partyHint").hidden = !!progress.error;
     $("partyHint").innerHTML = "You're on the reward for <b>" + fmt(tier.cost) + " cakes</b>, which gives <b>" +
       (tier.amount ? fmt(tier.amount * (tier.kind === "items" && side ? side.pays : 1)) + " " : "") +
