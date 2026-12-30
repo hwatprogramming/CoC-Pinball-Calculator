@@ -50,6 +50,11 @@ The best one, cause Claude can count every ball. Lower multiplier means more bal
   stars and cards off the balls, then units minus those balls = can hits + item hits.
 - **Expected:** run the maths part of `index.html`, from `EVENTS` to `Wording`, in Node. Use `playMany` with the tiers off, then `chanceOf`.
 
+## Waiting to be counted
+
+- **Another recorded run**, told 31 Dec 2026. The video isn't sent yet. It needs the file's path on my computer, not a copy in this repo. Multiplier,
+  pinballs and event not said yet. Take this out once it's a row below.
+
 ## Full runs
 
 | Date | Event | Pinballs used | Multiplier | Got | Expected | Chance of that or more | Notes |
