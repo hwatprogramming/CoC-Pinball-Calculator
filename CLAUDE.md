@@ -62,6 +62,8 @@ Everything else gets worked out from these.
 - Don't suggest work, don't pull tasks up from the backlog, and don't ask if it's done or what's next.
 - When I bring a feature or a bug, do it like normal. After that it's done again, without me saying so.
 - Leftovers, and things I haven't tried yet, go in the backlog. Don't raise them.
+- **Coming from me on 31 Dec 2026:** how many cans my friend and I really have. When I send it, check it against "Still to check" in
+  [`doc/reference/my-runs.md`](doc/reference/my-runs.md).
 
 [The nearest 3-4 tasks. When I say "continue", start at the first one, and go on to the next by yourself. Take a step out
 when it's done.]

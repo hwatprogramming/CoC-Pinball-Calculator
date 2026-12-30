@@ -23,9 +23,9 @@ Three places, with Gold Rush on:
 
 | Source | Chance per shot | Cans at x1 | Where it's from |
 |---|---|---|---|
-| Can slot (bottom, right of the star) | 22% | 1 | 22% is the wiki's. The 1 is on my phone too: it shows x5 at x5 |
-| Star slot, then Radish Run | 1.7% × 13.79% | 40 + 5 per radish found | 1.7% is the wiki's. 13.79% is from my phone. The formula's mine |
-| Card slot (middle), Purple Drink Card | 3.3% × 7.98% | 15 | 3.3% is the wiki's. 7.98% is from my phone. The 15 is from a video, 30 Dec |
+| Can slot (bottom, right of the star) | 22% | 1 | 22% is the wiki's, and the game says the same. The 1 is on my phone too: it shows x5 at x5 |
+| Star slot, then Radish Run | 1.7% × 13.79% | 40 + 5 per radish found | Both are in the game. The formula's mine |
+| Card slot (middle), Purple Drink Card | 3.3% × 7.98% | 15 | Both are in the game. The 15 is from a video, 30 Dec |
 | Card slot (middle), Gold Drink Card | 3.3% × 1.99% | 50 | Chance the same. The 50 is from a video, 30 Dec |
 
 Everything is times the multiplier.
@@ -34,7 +34,7 @@ Everything is times the multiplier.
 
 My words: "theres an event from the middle slot that all sources dont mention that gives cans".
 
-- Only comes up while Gold Rush is on. I shoot a Tatari at someone's camp to find radishes (Radroots), with a hint of how far off the
+- Comes up while Gold Rush is off too, and so do the Drink Cards. Seen in my run on 30 Dec, the day before Gold Rush. I shoot a Tatari at someone's camp to find radishes (Radroots), with a hint of how far off the
   shot was. It takes time to play, and gives no candy.
 - **How often**, from [my phone, 29 Dec](2026-12-29-star-slot-chances.jpg): Raid 48.28%, Duel 17.24%, **Radish Run 13.79%**, Visit 12.07%,
   Feed 8.62%. So about 1 in 430 shots.
@@ -50,6 +50,8 @@ My words: "theres an event from the middle slot that all sources dont mention th
   they're hard to find, so they're rare and don't matter much. [30 Dec]
 - The six runs paid 55, 60, 60, 65, 45 and 55 at x1, so **57 on average**. Use 57 in the calculator, it doesn't need the formula. The check
   table below still uses 55, and 57 adds about 50 cans for 10,694 pinballs.
+- My recorded run had three more, all 3 found: two paid 1,100 at x20, so 55, and one paid double cause 2 balls hit the star slot in one press.
+  With those and one from a video it's 10 runs, average 56. The page still says 57, too close to matter. [30 Dec]
 - The video looks like 6 shots a run, so 40 to 70 cans at x1.
 - A reward that changes from run to run barely moves the chances. Whether I get a run at all matters a lot more.
 
@@ -186,7 +188,7 @@ Radish Run, 422 purple drink cards, 351 gold ones.
 | Bottom mid-right | 22% |
 | Bottom right | 25.5% |
 
-They add up to 99.6%.
+They add up to 99.6%. **The game says 25.5% for the far left too**, so that's 100%. The rest are the same. [I tapped them all, 30 Dec]
 
 **Multipliers, and the pinballs I need to pick one:** x1 and x2 any, x3 240, x5 360, x10 600 or 720 (the wiki has both), x20 1,200, x40 2,400,
 x60 4,800, x100 7,200, x150 12,000, x200 18,000. They aren't the same as the raft ones. Switching down when I'm below a multiplier's number locks

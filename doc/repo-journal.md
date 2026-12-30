@@ -66,6 +66,13 @@ are rods or drinks, a bit confusing.
 I have a feeling that our calculations are off and it's really pessimistic, but I can't put my finger on it. When I do spend my pinballs, can
 you record it so it serves as data?
 
+## 30 Dec 2026, A feeling we're missing something
+
+Then how did my friend get 27k drinks from 13k pinballs? According to him: "I doubt that's avg, 5k pb can have at least 3-5k cans". I have a
+feeling we're missing something.
+
+I'll let you know the drink cans that me and my friend actually got tomorrow, when Gold Rush starts.
+
 # Repo summary
 
 [Kept by Claude, built from the entries above. Every line carries the date of the
@@ -81,6 +88,7 @@ before any goals.]
 - I've saved up 10k pinballs, and I'm aiming for MVP in the next Gold Rush and 1st place in fishing. I also want the most candy out of them,
   by progressing in stages. [30 Dec]
 - The page feels too pessimistic, and I can't tell why. My runs get recorded to find out. [30 Dec]
+- My friend got 27k cans from 13k pinballs, and I have a feeling we're missing something. [30 Dec]
 
 ## Ideas and features
 

@@ -87,7 +87,7 @@ When Gold Rush starts, I'll say how many cans my friend and I really have. Writt
 
 - **Mine should be what I had before this run, plus 8,846** (8,381 and the party's 465).
 - If I have more than that, cans are coming from somewhere nobody counted. If it's the same, nothing's missing.
-- For my friend, ask how many they had before, and if the Gold Drink Card was the 15k one (see "Before this log").
+- For my friend, ask how many he had before, and if the Gold Drink Card was the 15k one (see "Before this log").
 
 ### Getting the recording on my laptop
 
@@ -172,7 +172,7 @@ Where the balls landed, 822 shots. It's those five, plus 12 shots from the "3 PI
 
 | Who | Pinballs | Multiplier | Got | Expected | Chance of that or more | Not known |
 |---|---|---|---|---|---|---|
-| My friend | 13,000 | x150 | 27,000 cans | 6,090 | about 1 in 350, or 1 in 200 with party | They said 4 radishes gave 15k, a gold card gave 9k, and the rest came from "here and there". It fits exactly if those two got mixed up: 4 radishes pay 60 × 150 = 9,000, and a Gold Drink Card with 2 balls pays 2 × 50 × 150 = 15,000. The last 3,000 is 20 can hits, about what's normal. Not checked with them |
+| My friend | 13,000 | x150 | 27,000 cans | 6,090 | about 1 in 350, or 1 in 200 with party | He said 4 radishes gave 15k, a gold card gave 9k, and the rest came from "here and there". It fits exactly if those two got mixed up: 4 radishes pay 60 × 150 = 9,000, and a Gold Drink Card with 2 balls pays 2 × 50 × 150 = 15,000. The last 3,000 is 20 can hits, about what's normal. Not checked with him |
 | Me | about 500 | not known | 200+ rods, 40 of them from the party | 121 + 40 | about 7% at x5, close to 0% at x1 or x2 | The multiplier, and if I collected trees |
 
 ## How much it takes to tell
