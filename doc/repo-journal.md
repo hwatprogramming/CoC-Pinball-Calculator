@@ -42,6 +42,13 @@ x5 at 10k pinballs is quite hardcore.
 Most of the time I'm comfortable with x20 and x10. Before this repo, if I had a lot, I stuck to x20 even when I could go to x40, but this repo
 tells me x10 is safer.
 
+## 30 Dec 2026, Why I'm so on about CoC now
+
+[Said in the diary, sent here 30 Dec 2026.]
+
+Why am I so on about CoC now? Cause I stockpiled 10k pinballs and I'm aiming for MVP in the next Gold Rush and 1st place in fishing, if
+possible. And with 10k pinballs, ideally, I'd want to optimise the amount of candy I get by progressing in stages.
+
 # Repo summary
 
 [Kept by Claude, built from the entries above. Every line carries the date of the
@@ -54,6 +61,8 @@ before any goals.]
 
 - I don't know which multiplier to use when I want to reliably get an amount of energy cans. [29 Dec]
 - I work out my pinballs by myself to get the most for a certain event. [30 Dec]
+- I've saved up 10k pinballs, and I'm aiming for MVP in the next Gold Rush and 1st place in fishing. I also want the most candy out of them,
+  by progressing in stages. [30 Dec]
 
 ## Ideas and features
 

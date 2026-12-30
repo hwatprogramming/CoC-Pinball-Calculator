@@ -199,6 +199,14 @@ So 400 every 10 hours, or 960 a day if none sits full. I normally collect twice 
 
 **Other pinballs won back:** the capsule bumper at the top left, the card slot, and Duel.
 
+### Candy
+
+[Sent from the diary, 30 Dec 2026.]
+
+- **Candy Boosts from stages add up, they don't multiply.** Mine are x28.3 in total, and my machine shows 2,830 and 5,660, so 100 and 200
+  times 28.3.
+- The table of which stage gives what is in the CoC-Stage-Runner repo, `doc/reference/star-rewards.md`.
+
 ### Other events, at x1
 
 [I sent the wiki pages for these too. Whether they go in the calculator isn't decided.]
