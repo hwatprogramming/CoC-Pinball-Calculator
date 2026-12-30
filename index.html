@@ -1047,7 +1047,13 @@ if (typeof document !== "undefined") (function () {
     $("barOf").textContent = "/ " + fmt(tier.cost);
     var prize = STAGES[stage][STAGES[stage].length - 1], twin = /time\)/.test(stageEl.options[stage].text);
     $("stageHint").hidden = !twin;
-    $("stageHint").textContent = "This one comes up twice. Pick the 2nd time if you already got " + fmt(prize[2]) + " " + prize[1] + " as a grand prize in this event.";
+    if (twin) {
+      // At 0 you're still finishing the grand prize before it, so the bar is what tells them apart.
+      var first = /1st/.test(stageEl.options[stage].text) ? stage : stage - 1;
+      var barBefore = function (i) { return fmt(STAGES[i - 1][STAGES[i - 1].length - 1][0]); };
+      $("stageHint").textContent = "This one comes up twice. Pick the 2nd time if you already got " + fmt(prize[2]) + " " + prize[1] + " as a grand prize in this event. " +
+        "If Grand Prize Progress is 0, look at the bar: out of " + barBefore(first) + " is the 1st time, out of " + barBefore(first + 1) + " is the 2nd time.";
+    }
     $("partyHint").hidden = !!progress.error;
     $("partyHint").innerHTML = "You're on the reward for <b>" + fmt(tier.cost) + " cakes</b>, which gives <b>" +
       (tier.amount ? fmt(tier.amount * (tier.kind === "items" && side ? side.pays : 1)) + " " : "") +

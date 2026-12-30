@@ -99,6 +99,7 @@ in the game myself yet.]
 - **Checked in the game** [[my phone, 30 Dec](2026-12-30-grand-prize.jpg)]: Grand Prize Progress 6/8 to 500 pinballs. So it's tier 17 or 25, both are
   220 cakes for 5 captures at 6/8. The list has the right grand prize, the right "/8" and the right reward there.
 - To tell them apart: it's 25 if I already got a 500 pinball grand prize this event. Or look at the next reward: 200 cakes means 17, 250 means 25.
+- **Settled: it was 17**, so the 1st 500 pinball grand prize. I got 40 rods after it, which is tier 18. The one after 25 pays 50. [30 Dec]
 - 6/8 means I'm on the 6th reward since the last grand prize, not that I've collected 6.
 
 ### Other minigames from the star slot
@@ -260,7 +261,7 @@ one 22% slot, at x1:
 
 **To check in the game:**
 
-- **Tatari Party rewards:** if I'm on tier 17 or 25. The rest of the list still isn't checked, only that one spot.
+- **Tatari Party rewards:** tier 17 and 18 are right. The rest of the list still isn't checked.
 - **The can slot:** 22%. The 1 can at x1 is done.
 - **Radish Run:** done, unless I see another 2 found. That one paid 45 at x1 when the formula says 50.
 
