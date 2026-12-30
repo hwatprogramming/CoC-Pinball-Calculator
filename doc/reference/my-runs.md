@@ -33,6 +33,20 @@ If I don't know one, I say so. A guess gets marked as a guess.
 
 [None yet.]
 
+## Videos of other people spending pinballs
+
+[My idea, 30 Dec 2026. Kept apart from my own runs.]
+
+- **Useful if** it shows the pinballs and cans or rods at the start and end, and the multiplier, with no cuts in between. If I can see where each
+  ball lands, count the star and card slots too.
+- **Pick them before knowing the result.** People post their lucky runs, so write down if the title gives away a big win.
+- **From a cloud session:** YouTube videos didn't open, cause its network blocks `*.googlevideo.com`. Screenshots from the video work.
+
+| Video | Event | Pinballs used | Multiplier | Got | Expected | Chance of that or more | Big win in the title? |
+|---|---|---|---|---|---|---|---|
+
+[None yet.]
+
 ## Before this log
 
 [Missing details, and I brought them up cause they were high. So they're hints, and don't count with the full runs.]
