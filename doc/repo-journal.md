@@ -61,6 +61,11 @@ Can we also add an input for event tokens, how much I'm aiming for, and a switch
 I can't switch to rods, and it'll be nice if I can see rods in the table as well. Same for In plain words: it doesn't mention if the numbers
 are rods or drinks, a bit confusing.
 
+## 30 Dec 2026, It feels too pessimistic
+
+I have a feeling that our calculations are off and it's really pessimistic, but I can't put my finger on it. When I do spend my pinballs, can
+you record it so it serves as data?
+
 # Repo summary
 
 [Kept by Claude, built from the entries above. Every line carries the date of the
@@ -75,6 +80,7 @@ before any goals.]
 - I work out my pinballs by myself to get the most for a certain event. [30 Dec]
 - I've saved up 10k pinballs, and I'm aiming for MVP in the next Gold Rush and 1st place in fishing. I also want the most candy out of them,
   by progressing in stages. [30 Dec]
+- The page feels too pessimistic, and I can't tell why. My runs get recorded to find out. [30 Dec]
 
 ## Ideas and features
 

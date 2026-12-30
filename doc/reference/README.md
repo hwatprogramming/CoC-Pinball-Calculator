@@ -19,6 +19,7 @@ mention the filename in CLAUDE.md wherever it's used as a target.
 - [2026-12-30-grand-prize.jpg](2026-12-30-grand-prize.jpg): my phone, the Tatari Party screen. Grand Prize Progress 6/8 to 500 pinballs, and
   110/220 cakes for 5 captures.
 - [pinball-hoarding.md](pinball-hoarding.md): how I save up pinballs past the 420 limit, and which events still allow it.
+- [my-runs.md](my-runs.md): what I really got when I spent pinballs, next to what the page expects.
 
 ## Links
 
