@@ -55,6 +55,12 @@ I personally don't really have a target for drinks or rods. I just want to know 
 
 No need for a chart? I just want stats: I've got x pinballs, so expect drinks and rods, but also factor in Tatari Party, etc.
 
+## 30 Dec 2026, Rods too, not only drinks
+
+Can we also add an input for event tokens, how much I'm aiming for, and a switch for tokens vs drinks? Right now, from Each multiplier onwards,
+I can't switch to rods, and it'll be nice if I can see rods in the table as well. Same for In plain words: it doesn't mention if the numbers
+are rods or drinks, a bit confusing.
+
 # Repo summary
 
 [Kept by Claude, built from the entries above. Every line carries the date of the
@@ -78,6 +84,8 @@ before any goals.]
 - Leave the amount empty and get the ideal multiplier for landing within a range, like Raft Race. Built. [30 Dec]
 - It should land on x10 or x20 most of the time, that's what I'm comfortable with. x5 with 10k pinballs is too much tapping. [30 Dec]
 - Show how much I'd get on average, drinks and rods, with Tatari Party counted too. I don't have a target amount. Built. [30 Dec]
+- An amount box for the other event's token too, and a switch between tokens and drinks on every card. Built. [30 Dec]
+- Say if the numbers are rods or drinks in In plain words. Built. [30 Dec]
 
 ## Goals
 

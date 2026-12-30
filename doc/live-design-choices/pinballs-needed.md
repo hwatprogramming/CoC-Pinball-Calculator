@@ -2,6 +2,7 @@
 
 **What it is:** for the amount I want, how many pinballs each multiplier needs, and how many more that is than I have.
 
+- With two events on, two buttons pick which item it's for. If that one has no amount, it asks for one.
 - It counts everything the page counts, at the same "how sure".
 - If a multiplier needs more pinballs just to pick it, it shows that number. x200 never shows under 18,000.
 - With full trees ticked, the number is what I need **before** the 400 from the trees.

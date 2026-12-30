@@ -20,7 +20,7 @@ I can pick one back up. Nothing there moves up to `Next` by itself, only when I 
   reward list isn't checked either.
 - **How close:** cans start at ±50% now, cause ±25% said x5 and that was too much tapping. See if x10 and x20 come up when I'd expect them.
 - **Typing an amount**, with "Pinballs needed" and the gamble message.
-- **"Also on"** with the event that's running.
+- **"Also on"** with the event that's running, its own amount box, and the item buttons on every card.
 - **Changing the odds myself** in `index.html`.
 - **Numbers not checked in the game:** payouts for rafts, pickaxes, fertilizer, bullet coins, torches and skateboards, Radish Run's average,
   Duel's chances, the 600 pinballs for x10, and the 22% can slot. All but the can slot are tagged on the page under "Chances and payouts".

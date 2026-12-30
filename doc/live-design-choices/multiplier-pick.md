@@ -24,7 +24,8 @@ My words: "can i leave how many cans i want and give me the ideal multipler to g
     with 10,694 pinballs, so it would always say it can't.
 - **The other events start at ±25%.** They swing less, so ±50% would send me to x100 for rods. ±25% gives x40.
 - Each event remembers its own ±.
-- The other cards show a range instead of a chance. "Pinballs needed" is hidden, cause there's no amount to work it out for.
+- The other cards show a range instead of a chance. "Pinballs needed" is hidden, cause there's no amount to work it out for,
+  unless the second event has one.
 - The range leaves out the same share of bad luck and good luck. The ± is how far its further end is from the average.
 - When I type an amount, the ± isn't used, so it's hidden.
 
