@@ -52,24 +52,18 @@ Everything else gets worked out from these.
 
 ## Next
 
+**Project status: done, my call 30 Dec 2026.** I'll come back if I think of a new feature or find a bug while using it.
+- It stays done after new features and bug fixes. This note only comes off when I say to remove the done status.
+- Don't suggest work, don't pull tasks up from the backlog, and don't ask if it's done or what's next.
+- When I bring a feature or a bug, do it like normal. After that it's done again, without me saying so.
+- Leftovers, and things I haven't tried yet, go in the backlog. Don't raise them.
+
 [The nearest 3-4 tasks. When I say "continue", start at the first one, and go on to the next by yourself. Take a step out
 when it's done.]
-
-1. **Try, still going.** Everything is built and online [30 Dec]. I've started trying it on my phone, and Claude fixes what I find.
-   - **Tatari Party:** 1 of the 3 boxes is open. Progress 6 and 110 cakes match my phone. I can't tell yet if it's the 1st or 2nd 500 pinball
-     grand prize. The bar after the 5 captures tells: out of 200 is the 1st, out of 250 is the 2nd. Pick the 2nd till then.
-   - **How close:** cans start at ±50% now, cause ±25% said x5 and that was too much tapping. See if x10 and x20 come up when I'd expect them.
-   - **Not tried yet, or I haven't said:** typing an amount, and "Also on" with the event that's running.
-   - After that, tick the goals in the [repo journal](doc/repo-journal.md) that work.
 
 ## Open questions
 
 [Things not decided yet. Remove one once it's answered.]
-
-- Do I want to type an amount for both events, and get one multiplier for both? Now it picks for the top event only. Claude offered, I
-  haven't said.
-- Does "I was scared I'd fall asleep" go in the diary's all-in-one CoC app idea, as the problem? Claude asked, I haven't said.
-- Which payouts are still guesses: the ones tagged on the page under "Chances and payouts".
 
 ## Offline notes
 

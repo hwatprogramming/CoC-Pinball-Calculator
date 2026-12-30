@@ -20,7 +20,8 @@
 
 - **800 a day from trees while I'm saving up.** I can't collect at 420 or more.
 - **Event rewards I'm holding back.** I add them to my pinballs myself.
-- **Candy.** Not talked about.
+- **Candy.** [My call, 30 Dec 2026] It's mainly for Stage Runner, since that's the one that affects it the most.
+- **Pinballs from the capsule bumper.** [My call, 30 Dec 2026, no reason given] So the numbers could be a bit low.
 
 ## Checked against
 

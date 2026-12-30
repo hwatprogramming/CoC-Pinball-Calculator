@@ -19,5 +19,7 @@ stats for the other event token?" [30 Dec 2026]
 
 - **The multiplier is picked for the top event only.** The other item is just shown. **Cost:** it won't tell me which multiplier gets me an
   amount of both.
+  - **Rejected:** one multiplier for an amount of both. I don't really have a target, I just want to know how much I can get on average.
+    [Me, 30 Dec 2026]
 - **"Each multiplier" and "Pinballs needed" stay about the top event**, cause they're for the amount I typed.
 - Turning the second event on never changes the first one's numbers. They have separate random numbers for that.

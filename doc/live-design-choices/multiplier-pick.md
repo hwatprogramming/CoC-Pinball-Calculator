@@ -43,4 +43,4 @@ My words: "can i leave how many cans i want and give me the ideal multipler to g
 
 ## How sure
 
-- Same 5 levels as Raft Race: 80, 90, 95, 99 and 99.9%. Starts at 90%. [Claude's default, I haven't said.]
+- Same 5 levels as Raft Race: 80, 90, 95, 99 and 99.9%. Starts at 90%. [My pick, 30 Dec 2026. It was Claude's default first.]

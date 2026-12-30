@@ -249,9 +249,9 @@ one 22% slot, at x1:
    - The other events: rods, rafts, skateboards, pickaxes and so on.
    - Pinballs needed for an amount I want.
 
-   Mine also picks the multiplier and counts Radish Run, which that one doesn't. Its chart and candy weren't talked about, so they're not in.
-4. **How sure is "reliably"?** Same as Raft Race for now: I can change it on the page, and it starts at 9 in 10. [Claude's default, 30 Dec.
-   Asked twice, I haven't said.]
+   Mine also picks the multiplier and counts Radish Run, which that one doesn't. Its chart and candy aren't in, my call 30 Dec. Why is in the
+   [repo journal](../repo-journal.md), under Rejected.
+4. ~~How sure is "reliably"?~~ **Decided 30 Dec:** 90%, so 9 in 10. I can change it on the page, same as Raft Race.
 5. ~~Pinballs still to come.~~ **Decided 30 Dec:** one box for the pinballs I have, plus a tick for full trees that adds 400. My words: "well
    if i spend all my pinballs while my tree is full, thats an additional 400". That's about 185 more cans.
    - Not counted: 800 a day from trees while I'm saving up, cause I can't collect at 420 or more. See [pinball-hoarding.md](pinball-hoarding.md).

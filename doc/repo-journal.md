@@ -49,6 +49,12 @@ tells me x10 is safer.
 Why am I so on about CoC now? Cause I stockpiled 10k pinballs and I'm aiming for MVP in the next Gold Rush and 1st place in fishing, if
 possible. And with 10k pinballs, ideally, I'd want to optimise the amount of candy I get by progressing in stages.
 
+## 30 Dec 2026, Only how much I can get
+
+I personally don't really have a target for drinks or rods. I just want to know how much stuff I can get, on average.
+
+No need for a chart? I just want stats: I've got x pinballs, so expect drinks and rods, but also factor in Tatari Party, etc.
+
 # Repo summary
 
 [Kept by Claude, built from the entries above. Every line carries the date of the
@@ -71,6 +77,7 @@ before any goals.]
 - Show the other event's token too when Gold Rush and another event are on together. Built. [30 Dec]
 - Leave the amount empty and get the ideal multiplier for landing within a range, like Raft Race. Built. [30 Dec]
 - It should land on x10 or x20 most of the time, that's what I'm comfortable with. x5 with 10k pinballs is too much tapping. [30 Dec]
+- Show how much I'd get on average, drinks and rods, with Tatari Party counted too. I don't have a target amount. Built. [30 Dec]
 
 ## Goals
 
@@ -91,6 +98,12 @@ date and why, never gets deleted. I say when the app is done, with `/project-don
 ## Rejected
 
 [Ideas and goals dropped, with the date and why.]
+
+- **One multiplier for an amount of both events.** I don't really have a target for drinks or rods, I just want to know how much I can get on
+  average. [30 Dec 2026]
+- **Candy on the page.** It's mainly for Stage Runner, since that's the one that affects it the most. [30 Dec 2026]
+- **A chart.** I just want stats. [30 Dec 2026]
+- **Counting pinballs from the capsule bumper.** I said ignore it, no reason given. So the page's numbers could be a bit low. [30 Dec 2026]
 
 ## Look
 
