@@ -23,6 +23,9 @@ the Tatari Party tiers, the other events, and pinballs needed for an amount. If 
 - **Live at https://hwatprogramming.github.io/CoC-Pinball-Calculator/** (GitHub Pages, from `main`). Every push to `main` updates it in
   about a minute. [Since 30 Dec 2026] It's mainly for me, but the repo is public for this, so nothing private goes in here.
 
+- **In a cloud session:** `/project-done` isn't there, it's not in this repo. Run it on my computer, or paste its `SKILL.md`. GitHub Pages can't be
+  checked from there either, so I check the live page myself.
+
 ## Trying it
 
 - **Double-click `index.html`.** It's one file: no install, no build step, no internet. It remembers what I typed last time.

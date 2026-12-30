@@ -16,6 +16,28 @@
 - Full trees, if I tick it: 400 more. My words: "well if i spend all my pinballs while my tree is full, thats an additional 400".
 - Tatari Party, if I tick it. See [tatari-party.md](tatari-party.md).
 
+## Pinballs I win back
+
+[I asked on 30 Dec 2026 if it recycles the pinballs from gold cards. It does.]
+
+- They go back in the pile and get played again at the same multiplier, and so do the ones those win. When what's left is too little for that
+  multiplier, it steps down and uses up the rest.
+- "Press about" already includes them.
+- On average, from 10,694 pinballs:
+
+| From | At x1 | Pinballs back |
+|---|---|---|
+| Purple Pinball Cards | 10 | 350 |
+| Duel | 3 per right Tatari | 220 |
+| Gold Pinball Cards | 30 | 210 |
+| Blue Pinball Cards | 5 | 180 |
+| **Total** | | **960** |
+
+- Playing those wins back a bit more, so it ends up around 1,050 extra.
+- **Why gold is only 210:** it's rare, about 1 in 1,520 shots. At x10 that's about 1,070 shots, so about half the time I'd see none. One pays 300.
+- Tatari Party pinballs get played again too, but only if I tick it. They're not in the table.
+- Gold **Drink** Cards give cans, not pinballs, so there's nothing to play again.
+
 ## What doesn't
 
 - **800 a day from trees while I'm saving up.** I can't collect at 420 or more.
