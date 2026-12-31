@@ -557,7 +557,7 @@ var CARD_SLOT = 3.3;    // center, gives a card
 // Other ways to get cans, only while Gold Rush is on. chance = out of the
 // times you hit that slot. Tap the slot in the game to see it.
 var CAN_EXTRAS = [
-  { name: "Radish Run",         slot: "star", chance: 13.79, pays: 57, guess: true },  // average of 6 runs, they paid 45 to 65
+  { name: "Radish Run",         slot: "star", chance: 13.79, pays: 54, guess: true },  // average of 14 runs, they paid 15 to 65
   { name: "Purple Drink Card",  slot: "card", chance: 7.98,  pays: 15 },
   { name: "Gold Drink Card",    slot: "card", chance: 1.99,  pays: 50 }
 ];
@@ -1189,7 +1189,7 @@ if (typeof document !== "undefined") (function () {
     if (event.id === GOLD || other && other.id === GOLD) {
       var radish = CAN_EXTRAS.filter(function (o) { return o.name === "Radish Run"; })[0];
       html += "<li><strong>Play every Radish Run.</strong> These numbers count on it" +
-        (radish && radish.guess ? ", at " + radish.pays + " cans each at x1. That's a guess from 6 runs." : ".") + "</li>";
+        (radish && radish.guess ? ", at " + radish.pays + " cans each at x1. That's a guess from 14 runs." : ".") + "</li>";
     }
     if (d.party && STAGES_GUESS) html += "<li><strong>Tatari Party rewards are counted.</strong> They're from other players' sites, not checked in the game yet.</li>";
     if (!d.party) html += "<li><strong>Tatari Party rewards aren't counted.</strong> Turn them on above if it's running.</li>";

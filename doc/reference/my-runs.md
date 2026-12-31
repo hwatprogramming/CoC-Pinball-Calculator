@@ -58,6 +58,8 @@ The best one, cause Claude can count every ball. Lower multiplier means more bal
 
 ## Full runs
 
+[Expected is with 57 cans a Radish Run, what the page used till 31 Dec 2026. It's 54 now, about 2% fewer cans.]
+
 | Date | Event | Pinballs used | Multiplier | Got | Expected | Chance of that or more | Notes |
 |---|---|---|---|---|---|---|---|
 | 30 Dec 2026 | Fishing, and the can slot while Gold Rush was off | 14,014 | x20, last 24 pinballs at x1 and x2 | 8,381 cans, 3,229 rods | 6,567 cans, 3,386 rods | 15% cans, 72% rods | Recorded, 803 balls. 3 Radish Runs, one paid double |

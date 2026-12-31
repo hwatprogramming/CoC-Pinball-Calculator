@@ -50,12 +50,12 @@ My words: "theres an event from the middle slot that all sources dont mention th
   matter much. [30 Dec]
 - **0 found pays 15 at x1, not 40.** I got 45 at x3. [31 Dec] So the formula only works from 3 up. It pays 15 for 0, 45 for 2, 55 for 3, 60 for 4 and
   65 for 5. That also settles the 2 found that paid 45. 1 found would be about 30, but that's Claude's guess.
-- The six runs paid 55, 60, 60, 65, 45 and 55 at x1, so **57 on average**. Use 57 in the calculator, it doesn't need the formula. The check
-  table below still uses 55, and 57 adds about 50 cans for 10,694 pinballs.
+- The six runs paid 55, 60, 60, 65, 45 and 55 at x1, so 57 on average. The calculator doesn't need the formula, only the
+  average. It used 57 till 31 Dec, and **now it's 54**. The check table below uses 55.
 - My recorded run had three more, all 3 found: two paid 1,100 at x20, so 55, and one paid double cause 2 balls hit the star slot in one press.
-  With those and one from a video it's 10 runs, average 56. The page still says 57, too close to matter. [30 Dec]
-- My 31 Dec run had four more, at x1 they're 55, 60, 60 and 15. That's 14 runs, average 54. With 54 on the page, 10,000 pinballs would show about 80
-  fewer cans, 2% less. Not changed. [31 Dec]
+  With those and one from a video it's 10 runs, average 56. [30 Dec]
+- My 31 Dec run had four more, at x1 they're 55, 60, 60 and 15. That's 14 runs, average 54. I said yes to 54 on the page, so 10,000 pinballs
+  show about 80 fewer cans, 2% less. [31 Dec]
 - The video looks like 6 shots a run, so 40 to 70 cans at x1.
 - A reward that changes from run to run barely moves the chances. Whether I get a run at all matters a lot more.
 

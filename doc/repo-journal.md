@@ -79,6 +79,18 @@ I'll let you know the drink cans that me and my friend actually got tomorrow, wh
 
 I also recorded spending another round of pinballs for the pinball calculator.
 
+## 31 Dec 2026, The main purpose of this app
+
+I think the main purpose of this app was to investigate why my friend got so many drinks with so few pinballs, but it's unexplained so far.
+
+Maybe he had more pinballs than he reported, or he's just really lucky. I'll never know. He said that he got gold cards, which I think sways
+the output of drinks more.
+
+## 31 Dec 2026, Still feels pessimistic
+
+I'm still feeling that the calculations are more pessimistic or missing something, so do keep it in the backlog until I want to come back to
+investigate again.
+
 # Repo summary
 
 [Kept by Claude, built from the entries above. Every line carries the date of the
@@ -93,8 +105,10 @@ before any goals.]
 - I work out my pinballs by myself to get the most for a certain event. [30 Dec]
 - I've saved up 10k pinballs, and I'm aiming for MVP in the next Gold Rush and 1st place in fishing. I also want the most candy out of them,
   by progressing in stages. [30 Dec]
-- The page feels too pessimistic, and I can't tell why. My runs get recorded to find out. [30 Dec]
+- The page feels too pessimistic, and I can't tell why. My runs get recorded to find out. [30 Dec] Still feels that way after two recorded
+  runs, so it stays in the backlog till I want to investigate again. [31 Dec]
 - My friend got 27k cans from 13k pinballs, and I have a feeling we're missing something. [30 Dec]
+- The main purpose of this app: finding out why my friend got so many drinks with so few pinballs. Unexplained so far. [31 Dec]
 
 ## Ideas and features
 

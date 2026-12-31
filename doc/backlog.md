@@ -11,6 +11,22 @@ I can pick one back up. Nothing there moves up to `Next` by itself, only when I 
 
 [None yet.]
 
+## To investigate again, only when I say
+
+[My ask, 31 Dec 2026. Don't raise it. Everything found so far is in [my-runs.md](reference/my-runs.md).]
+
+**I still feel the page is too pessimistic, or missing something that gives cans.**
+
+- **Ruled out so far:** the slot chances. 2,015 balls match the game, cans and rods are both 22.0%. And a big source nobody counted: at most 269 of my
+  14,403 cans aren't explained.
+- **Not ruled out, Claude's list:**
+  - **How often a star is a Radish Run.** I had 7 out of 20, the game says 13.79%. Luck so far, and it's what would change the cans the most.
+  - **Big wins happen more often than the page shows.** When I hold, 2 balls in the card or star slot in one press pay double. The page counts every ball
+    by itself. The average is right, but 27,000 cans from 13,000 pinballs at x150 is 1 in 80, not 1 in 350.
+  - **Capsule bumper pinballs** are left out on purpose. They were 210 over my two runs, about 1% of my pinballs.
+  - **Where the 269 cans came from**, and what kind of gold cards my friend got.
+- **What would help:** more recorded runs, also the boring ones. Write down my cans right before the first press and right after the last one.
+
 ## Testing through daily use
 
 [Built, but I haven't tried them or haven't said. I test by using the app. Take one out when I say it works. Don't raise them.]
@@ -31,7 +47,6 @@ I can pick one back up. Nothing there moves up to `Next` by itself, only when I 
 
 - **Take the guess tags off Cozy Farm (2), Zobo Shooter (100) and Artifact Adventure (1)?** Videos of other people's runs show those payouts.
 - **Set `STAGES_GUESS` to `false`?** Party rewards matched the list for tiers 1 to 89 in the videos, and 19 to 56 in my own runs.
-- **Change Radish Run from 57 to 54 cans?** That's the average of 14 runs now, after I got one with 0 found. It takes about 2% off the cans. [31 Dec]
 - **Fix the line under "Chances and payouts"** that says the slot chances are from the wiki? I've checked them in the game now, and they're the same.
 
 ## Skipped

@@ -34,7 +34,7 @@ the Tatari Party tiers, the other events, and pinballs needed for an amount. If 
 - It's only numbers I type in. It doesn't read or change any files of mine.
 - **To check it with Playwright CLI:** it can't open `file:` pages, so serve the folder first
   (`python -m http.server 8765 --bind 127.0.0.1`) and open `http://127.0.0.1:8765/index.html` in its own session (`-s=pinball`).
-- **Numbers to check against** are in the notes. That table counts 55 cans a Radish Run and the page counts 57, so the page is a little higher.
+- **Numbers to check against** are in the notes. That table counts 55 cans a Radish Run and the page counts 54, so the page is a little lower.
 
 ## What I can change myself
 
