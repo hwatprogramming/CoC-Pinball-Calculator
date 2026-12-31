@@ -41,6 +41,7 @@ My words: "can i leave how many cans i want and give me the ideal multipler to g
 
 - If the answer uses a number I haven't checked in the game, the card says which one. A tag only at the bottom of the page was too easy
   to miss.
+- Cozy Farm (2), Zobo Shooter (100) and Artifact Adventure (1) lost their tag, cause videos of other people's runs show those payouts. [My ok, 31 Dec 2026]
 
 ## How sure
 

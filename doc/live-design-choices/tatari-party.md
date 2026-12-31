@@ -21,4 +21,5 @@
 
 - [Another player's Reward Calculator](https://adj-acent.github.io/ClashOfCritterResourceCalculator/) and
   [TataDex](https://tatadex.org/events/rewards/?activity=pinball) have the same 150 rewards. Only the numbers are used, none of their code.
-- **Cost:** only two spots are checked in the game, 6/8 to 500 pinballs and the 40 rods before the 1st one, and both were right. Fertilizer and bullet coins can be about 2% off on 11 of them.
+- **Cost:** tiers 90 to 150 aren't checked. Tiers 1 to 89 matched other people's videos, and 19 to 56 my own runs, so the page stopped
+  calling them unchecked. [My ok, 31 Dec 2026] Fertilizer and bullet coins can be about 2% off on 11 of them.

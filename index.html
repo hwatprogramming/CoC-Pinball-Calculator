@@ -544,9 +544,9 @@ var EVENTS = [
   { id: "fishing",  name: "Fishing Contest",    item: "rods",         one: "rod",         chance: 22, pays: 1 },
   { id: "raft",     name: "Raft Race",          item: "rafts",        one: "raft",        chance: 22, pays: 1,   guess: true },
   { id: "treasure", name: "Treasure Hunt",      item: "pickaxes",     one: "pickaxe",     chance: 22, pays: 1,   guess: true },
-  { id: "farm",     name: "Cozy Farm",          item: "fertilizer",   one: "fertilizer",  chance: 22, pays: 2,   guess: true },
-  { id: "zobo",     name: "Zobo Shooter",       item: "bullet coins", one: "bullet coin", chance: 22, pays: 100, guess: true },
-  { id: "artifact", name: "Artifact Adventure", item: "torches",      one: "torch",       chance: 22, pays: 1,   guess: true },
+  { id: "farm",     name: "Cozy Farm",          item: "fertilizer",   one: "fertilizer",  chance: 22, pays: 2 },
+  { id: "zobo",     name: "Zobo Shooter",       item: "bullet coins", one: "bullet coin", chance: 22, pays: 100 },
+  { id: "artifact", name: "Artifact Adventure", item: "torches",      one: "torch",       chance: 22, pays: 1 },
   { id: "marathon", name: "Marathon Party",     item: "skateboards",  one: "skateboard",  chance: 22, pays: 1,   guess: true }
 ];
 
@@ -596,7 +596,7 @@ var CAKES_PER_HIT = 4;
 // [cakes it costs, what it gives, how many].
 //   "cans"  only counts for Gold Rush.
 //   "items" counts for the other events, times what one hit pays.
-var STAGES_GUESS = true;   // make it false once the rewards are checked in the game
+var STAGES_GUESS = false;  // tiers 1 to 89 matched real runs. Make it true if a game update changes them
 var STAGES = [
   [ // stage 1, tiers 1 to 11
     [80, "pinballs", 80], [70, "candy"], [150, "captures", 5], [100, "cans", 50], [200, "pinballs", 120],
@@ -1371,9 +1371,9 @@ if (typeof document !== "undefined") (function () {
       MULTIPLIERS.filter(function (o) { return o.needs > o.x; }).map(function (o) {
         return "<li><span>" + badge(o.x) + (o.guess ? guess : "") + '</span><span class="pay">' + fmt(o.needs) + "</span></li>";
       }).join("") + "</ul>" +
-      '<p class="hint">A guess tag means it isn\'t checked in the game yet. The other slot chances and the pinballs you need are from the wiki. ' +
+      '<p class="hint">A guess tag means it isn\'t checked in the game yet. The slot chances are the ones the game shows. The pinballs you need are from the wiki. ' +
       'The Tatari Party tiers are from <a href="https://adj-acent.github.io/ClashOfCritterResourceCalculator/" target="_blank" rel="noopener">another player\'s Reward Calculator</a> ' +
-      'and <a href="https://tatadex.org/events/rewards/?activity=pinball" target="_blank" rel="noopener">TataDex</a>, which match, but I haven\'t checked them in the game. ' +
+      'and <a href="https://tatadex.org/events/rewards/?activity=pinball" target="_blank" rel="noopener">TataDex</a>. Tiers 1 to 89 matched real runs, the rest isn\'t checked. ' +
       "It's all in the tables at the top of this file, if a game update changes them.</p>";
   }
 

@@ -267,7 +267,7 @@ one 22% slot, at x1:
 
 **To check in the game:**
 
-- **Tatari Party rewards:** tier 17 and 18 are right. The rest of the list still isn't checked.
+- **Tatari Party rewards:** tiers 1 to 89 are right, from my runs and the videos. 90 to 150 aren't checked.
 - **The can slot:** 22%. The 1 can at x1 is done.
 - **Radish Run:** done. 1 and 6 found aren't checked, but they're rare.
 

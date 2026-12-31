@@ -48,7 +48,7 @@ Everything else gets worked out from these.
 | `PINBALLS_BACK`, `DUEL` | pinballs I win back |
 | `MULTIPLIERS` | the multipliers, and how many pinballs each one needs |
 | `FULL_TREES` | what full trees give, 400 |
-| `STAGES` | Tatari Party rewards. `STAGES_GUESS` above it goes to `false` once I've checked them in the game |
+| `STAGES` | Tatari Party rewards. `STAGES_GUESS` above it is `false`, cause tiers 1 to 89 matched real runs. Make it `true` if an update changes them |
 
 - `guess: true` next to a number tags it as a guess at the bottom of the page. For an event or Radish Run, "What to do" says it too.
   Take it out once I've checked it in the game.
