@@ -62,13 +62,6 @@ Everything else gets worked out from these.
 - Don't suggest work, don't pull tasks up from the backlog, and don't ask if it's done or what's next.
 - When I bring a feature or a bug, do it like normal. After that it's done again, without me saying so.
 - Leftovers, and things I haven't tried yet, go in the backlog. Don't raise them.
-- **My ask, 31 Dec 2026: when I say "continue", do these two.** Everything they need is in
-  [`doc/reference/my-runs.md`](doc/reference/my-runs.md). Then take this out, and it's done again.
-  1. **Count my 31 Dec recording.** It's on my PC, see "Waiting to be counted". Do it the way "How Claude counts a video" says, add its row to
-     "Full runs", and compare all my runs together with the page.
-  2. **Check my cans**, see "Still to check, 31 Dec 2026". Say what it can and can't tell, cause what I had before isn't known.
-  - Tell me the result, commit and push. Don't change the odds on the page without my yes.
-- **Still coming from me:** how many cans my friend really has. Don't wait for it.
 
 [The nearest 3-4 tasks. When I say "continue", start at the first one, and go on to the next by yourself. Take a step out
 when it's done.]

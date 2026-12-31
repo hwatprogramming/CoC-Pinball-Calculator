@@ -30,7 +30,8 @@ I can pick one back up. Nothing there moves up to `Next` by itself, only when I 
 [Claude's, 30 Dec 2026. Don't raise them, and don't change the page without my yes.]
 
 - **Take the guess tags off Cozy Farm (2), Zobo Shooter (100) and Artifact Adventure (1)?** Videos of other people's runs show those payouts.
-- **Set `STAGES_GUESS` to `false`?** Party rewards matched the list for tiers 1 to 89 in the videos, and 19 to 48 in my own run.
+- **Set `STAGES_GUESS` to `false`?** Party rewards matched the list for tiers 1 to 89 in the videos, and 19 to 56 in my own runs.
+- **Change Radish Run from 57 to 54 cans?** That's the average of 14 runs now, after I got one with 0 found. It takes about 2% off the cans. [31 Dec]
 - **Fix the line under "Chances and payouts"** that says the slot chances are from the wiki? I've checked them in the game now, and they're the same.
 
 ## Skipped

@@ -46,12 +46,16 @@ My words: "theres an event from the middle slot that all sources dont mention th
 - **A fifth one doesn't fit:** 2 found at x20 paid 900, so 45 at x1. The formula says 50 (1,000 at x20). 45 is what it gives for 1 found.
   Either it was 1 found, or 2 pays less than the formula says. Not settled. [30 Dec]
 - A sixth one fits: 3 found paid 165, no multiplier given. That's 55 at x3. [30 Dec]
-- So it's right for 3, 4 and 5 found. 0, 1 and 6 aren't checked, and 2 is in doubt. I looked for 0 and 1 in videos and
-  they're hard to find, so they're rare and don't matter much. [30 Dec]
+- So it's right for 3, 4 and 5 found. 1 and 6 aren't checked. I looked for 0 and 1 in videos and they're hard to find, so they're rare and don't
+  matter much. [30 Dec]
+- **0 found pays 15 at x1, not 40.** I got 45 at x3. [31 Dec] So the formula only works from 3 up. It pays 15 for 0, 45 for 2, 55 for 3, 60 for 4 and
+  65 for 5. That also settles the 2 found that paid 45. 1 found would be about 30, but that's Claude's guess.
 - The six runs paid 55, 60, 60, 65, 45 and 55 at x1, so **57 on average**. Use 57 in the calculator, it doesn't need the formula. The check
   table below still uses 55, and 57 adds about 50 cans for 10,694 pinballs.
 - My recorded run had three more, all 3 found: two paid 1,100 at x20, so 55, and one paid double cause 2 balls hit the star slot in one press.
   With those and one from a video it's 10 runs, average 56. The page still says 57, too close to matter. [30 Dec]
+- My 31 Dec run had four more, at x1 they're 55, 60, 60 and 15. That's 14 runs, average 54. With 54 on the page, 10,000 pinballs would show about 80
+  fewer cans, 2% less. Not changed. [31 Dec]
 - The video looks like 6 shots a run, so 40 to 70 cans at x1.
 - A reward that changes from run to run barely moves the chances. Whether I get a run at all matters a lot more.
 
@@ -265,7 +269,7 @@ one 22% slot, at x1:
 
 - **Tatari Party rewards:** tier 17 and 18 are right. The rest of the list still isn't checked.
 - **The can slot:** 22%. The 1 can at x1 is done.
-- **Radish Run:** done, unless I see another 2 found. That one paid 45 at x1 when the formula says 50.
+- **Radish Run:** done. 1 and 6 found aren't checked, but they're rare.
 
 ## Watch out
 

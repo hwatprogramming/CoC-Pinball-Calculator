@@ -48,26 +48,20 @@ The best one, cause Claude can count every ball. Lower multiplier means more bal
 - **Stars and cards:** the small number on those slots.
 - **Cans:** candy total minus party candy, divided by a side slot's candy, gives units. A side slot is 1 unit and a can or item slot is 2. Take
   stars and cards off the balls, then units minus those balls = can hits + item hits.
+- **Read the candy total right before it flashes.** It can stand still for a second or two and still go up. The party's candy is in it too, and the
+  party icon shows how much that was.
 - **Expected:** run the maths part of `index.html`, from `EVENTS` to `Wording`, in Node. Use `playMany` with the tiers off, then `chanceOf`.
 
 ## Waiting to be counted
 
-- **Another recorded run, 31 Dec 2026, 1:16 to 1:27am.** Found on my phone and copied to my PC. Take this out once it's a row below.
-  - **Video:** `private-test/pinball-run-2026-12-31.mp4` (11 min, 620 MB, 720 × 1568). On my phone it's `Movies/XRecorder0/XRecorder_20261231_03.mp4`.
-    Make a 5 pictures a second copy first, that's enough for counting.
-  - **Event:** Fishing Contest, plus the can slot. Gold Rush hadn't opened yet.
-  - **Multiplier:** x20 till 6 pinballs were left, then trees, then x3, and x1 for the last one.
-  - **Pinballs:** the screen first shows 3,436, then I claimed Fishing Contest rewards. 4,126 at the first press, 0 at the end. More came in on the
-    way from the party and trees.
-  - **Rods:** 2,369 in the Fishing Contest lobby just before the first press. The bubble on the event's icon has the number after that.
-  - **Cans:** the total isn't shown, so count the slot. There are a few Radish Runs, and a party reward that pays 200 cans.
-  - [Claude only skimmed it to write this. Check these numbers while counting.]
+[Nothing right now.]
 
 ## Full runs
 
 | Date | Event | Pinballs used | Multiplier | Got | Expected | Chance of that or more | Notes |
 |---|---|---|---|---|---|---|---|
 | 30 Dec 2026 | Fishing, and the can slot while Gold Rush was off | 14,014 | x20, last 24 pinballs at x1 and x2 | 8,381 cans, 3,229 rods | 6,567 cans, 3,386 rods | 15% cans, 72% rods | Recorded, 803 balls. 3 Radish Runs, one paid double |
+| 31 Dec 2026 | Fishing, and the can slot while Gold Rush was off | 6,106 | x20, last 286 pinballs at x3 and x1 | 5,088 cans, 1,506 rods | 2,858 cans, 1,475 rods | 5% cans, 41% rods | Recorded, 390 balls. 4 Radish Runs |
 
 ### 30 Dec 2026, recorded
 
@@ -77,41 +71,70 @@ The best one, cause Claude can count every ball. Lower multiplier means more bal
 - **Won back:** 1,640 from cards and Duels, and the page expects about 1,380. Capsules gave 150 more.
 - **Cans:** 3,681 from the slot, 4,400 from Radish Runs, 300 from a Purple Drink Card. Party gave 465 more, not in the table.
 - **Rods:** party gave 100 more, not in the table.
-
-| Slot | Hits of 803 | Mine | Mine + videos, 1,625 balls | Game says |
-|---|---|---|---|---|
-| Cans | 185 | 23.0% | 22.4% | 22% |
-| Rods, or the other event's item | 166 | 20.7% | 21.5% | 22% |
-| Cakes | 205 | 25.5% | 25.7% | 25.5% |
-| Other side, only candy | 198 | 24.7% | 24.7% | 25.5% |
-| Star | 14 | 1.7% | 2.0% | 1.7% |
-| Card | 35 | 4.4% | 3.8% | 3.3% |
-
-[Cans and rods with the videos are out of 1,613, one short video didn't show the split.]
-
-- **The page looks right.** All six runs together gave 59,765 cans and the page expects 57,496.
 - **I tapped every slot,** and the game shows the same chances as the page, also Radish Run 13.79% and the Drink Cards. They were all there with Gold Rush off.
 - **All 3 Radish Runs found 3 radishes.** Two paid 1,100, so 55 at x1. The third had 2 balls in the star slot in one press and paid double, 2,200.
 - **Piggy Bank event:** each reward card also puts pinballs in the pig, up to 2,500. Opening it costs $7.48, so the page leaves it out.
 
-### Still to check, 31 Dec 2026
+### 31 Dec 2026, recorded
 
-When Gold Rush starts, I'll say how many cans my friend and I really have. Written down before knowing:
+[Counted by Claude from the recording. Every one of the 28 presses adds up: balls, candy, rods, cakes and pinballs.]
 
-- **Mine should be what I had before this run, plus 8,846** (8,381 and the party's 465).
-- If I have more than that, cans are coming from somewhere nobody counted. If it's the same, nothing's missing.
-- **My cans once Gold Rush opened**, from my screenshots on 31 Dec: 13,461 at 8:26am, 13,221 at 8:27am, 9,444 at 8:42am. They go down cause I was
-  spending them, and I might have spent some before 8:26 too. The pictures are in `private-test/`, named `cans-2026-12-31-...`.
-- The 31 Dec run above came after this was written, so its cans are in there too. What I had before the 30 Dec run isn't written down anywhere.
-- For my friend, ask how many he had before, and if the Gold Drink Card was the 15k one (see "Before this log").
+- **Pinballs:** 4,126 at the first press, 10 from the City of Gold pass, 250 from the Christmas slot machine, 1,440 from the party, 280 from trees,
+  0 at the end.
+- **Won back:** nothing from cards or Duels, and the page expects about 600. That's a 2% chance. Capsules gave 60.
+- **Cans:** 1,243 from the slot, 3,545 from Radish Runs, 300 from a Purple Drink Card. Party gave 200 more, not in the table.
+- **Rods:** party gave 50 more, not in the table.
+- **Why so many cans:** 4 of the 7 stars were Radish Runs, and the page expects 1. That's about a 1% chance.
+- **Radish Runs:** 3 found paid 1,100 and 4 found paid 1,200, twice, all at x20. **0 found paid 45 at x3, so 15 at x1.** That one's new, see the
+  [notes](notes-from-the-diary.md#radish-run).
 
-### Getting the recording on my laptop
+### All my runs together
 
-It's already counted, so this is only for checking something again. It isn't in git, cause this repo is public and the recording shows friends' names
-and messages.
+| | Got | Expected | Chance of that or more |
+|---|---|---|---|
+| Cans | 13,469 | 9,428 | 4% |
+| Rods | 4,735 | 4,863 | 65% |
+| Pinballs won back from cards and Duels | 1,640 | 1,990 | 64% |
+
+Where the balls landed:
+
+| Slot | 30 Dec, 803 balls | 31 Dec, 390 balls | Both, 1,193 | Mine + videos, 2,015 | Game says |
+|---|---|---|---|---|---|
+| Cans | 185 | 80 | 22.2% | 22.0% | 22% |
+| Rods, or the other event's item | 166 | 94 | 21.8% | 22.0% | 22% |
+| Cakes | 205 | 102 | 25.7% | 25.8% | 25.5% |
+| Other side, only candy | 198 | 95 | 24.6% | 24.6% | 25.5% |
+| Star | 14 | 7 | 1.8% | 2.0% | 1.7% |
+| Card | 35 | 12 | 3.9% | 3.6% | 3.3% |
+
+[Cans and rods with the videos are out of 2,003, one short video didn't show the split.]
+
+- **The slots match the page.** With the videos, cans and rods both come out at 22.0%.
+- **I got more cans than average cause of Radish Runs.** I had 7 of them and the page expects about 3. They paid 7,945 of my 13,469 cans.
+- **Is Radish Run more common than the game says?** Can't tell yet. 7 out of 20 stars is about a 1 in 70 chance, but the videos only had 1 in about 19.
+  Together that's normal luck, about 1 in 9. It's the one to watch.
+- **All seven runs together, mine and the videos:** 64,853 cans, and the page expects about 60,300. That much or more happens 35% of the time.
+
+### My cans once Gold Rush opened
+
+[My numbers, 31 Dec 2026.]
+
+- **14,403 cans "from the 2 runs recorded".** Claude's count is 14,134: 8,846 from 30 Dec and 5,288 from 31 Dec, party rewards included.
+- **269 aren't explained**, about 2%. What I had before the 30 Dec run isn't written down, so it could be that.
+- Anything missed at x20 comes in twenties, and 269 doesn't. So leftover cans from before are more likely than a missed hit, but it isn't proof.
+- **So nothing big is missing.** If some source gives cans that nobody counted, it gave me 269 at most.
+- My screenshots fit: 13,461 at 8:26am, 13,221 at 8:27am and 9,444 at 8:42am, going down cause I was spending them.
+- **Next time:** write down my cans right before the first press. Then this is exact.
+
+### Getting the recordings on my laptop
+
+They're already counted, so this is only for checking something again. They aren't in git, cause this repo is public and the recordings show friends'
+names and messages.
 
 - **On my phone:** `Movies/CoC pinball/`. `pinball-run-2026-12-30-small.mp4` (131 MB) is enough for counting, it's 5 pictures a second.
   `pinball-run-2026-12-30-full.mp4` is 1.8 GB.
+- **The 31 Dec one** is `Movies/XRecorder0/XRecorder_20261231_03.mp4` on my phone, 620 MB. The small copy (123 MB) is only on my PC, in
+  `private-test/pinball-run-2026-12-31-small.mp4`.
 - **With USB debugging:** plug the phone in and tap Allow on it, it asks again for a new computer. Then from this folder:
 
   ```
@@ -189,6 +212,7 @@ Where the balls landed, 822 shots. It's those five, plus 12 shots from the "3 PI
 | Who | Pinballs | Multiplier | Got | Expected | Chance of that or more | Not known |
 |---|---|---|---|---|---|---|
 | My friend | 13,000 | x150 | 27,000 cans | 6,090 | about 1 in 350, or 1 in 200 with party | He said 4 radishes gave 15k, a gold card gave 9k, and the rest came from "here and there". It fits exactly if those two got mixed up: 4 radishes pay 60 × 150 = 9,000, and a Gold Drink Card with 2 balls pays 2 × 50 × 150 = 15,000. The last 3,000 is 20 can hits, about what's normal. Not checked with him |
+| My friend, 31 Dec | not known | not known | 31,000 cans in total | - | - | Told to me after Gold Rush opened. It's 4,000 more than before, and I don't know if he spent more pinballs. On average 4,000 takes about 8,500 |
 | Me | about 500 | not known | 200+ rods, 40 of them from the party | 121 + 40 | about 7% at x5, close to 0% at x1 or x2 | The multiplier, and if I collected trees |
 
 ## How much it takes to tell
@@ -207,6 +231,8 @@ Where the balls landed, 822 shots. It's those five, plus 12 shots from the "3 PI
 ## What could be too low
 
 - **The slot chances: no.** I tapped them all in the game on 30 Dec 2026. Star 1.7%, card 3.3%, cans and rods 22%, cakes 25.5%, same as the page.
-- **Pinball Cards:** people in the videos won back about twice what the page expects, but I won back a normal amount. Probably their luck.
+- **Pinball Cards:** people in the videos won back about twice what the page expects, but over two runs I won back a bit less than it expects. Probably
+  their luck.
+- **How often a star is a Radish Run:** the one to watch, see "All my runs together".
 - **A card that gives rods: no.** I tapped the card slot with Fishing Contest on, and the list only has candy, pinball and drink cards.
 - **Pinballs from the capsule bumper:** left out on purpose.
