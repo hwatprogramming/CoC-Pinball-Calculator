@@ -121,6 +121,9 @@ Where the balls landed:
 
 - **14,403 cans "from the 2 runs recorded".** Claude's count is 14,134: 8,846 from 30 Dec and 5,288 from 31 Dec, party rewards included.
 - **269 aren't explained**, about 2%. What I had before the 30 Dec run isn't written down, so it could be that.
+- **Pinballs I forgot, spent between the two recordings? No.** The cake bar was 2,086/2,860 at the end of 30 Dec and still 2,086/2,860 at the start of
+  31 Dec. 269 cans takes about 575 pinballs on average, and at x20 that would almost surely have moved it.
+- **Spent after the 31 Dec recording? Could be.** It stopped at 1:27am, and the trees had grown some more by the morning. No recording to check.
 - Anything missed at x20 comes in twenties, and 269 doesn't. So leftover cans from before are more likely than a missed hit, but it isn't proof.
 - **So nothing big is missing.** If some source gives cans that nobody counted, it gave me 269 at most.
 - My screenshots fit: 13,461 at 8:26am, 13,221 at 8:27am and 9,444 at 8:42am, going down cause I was spending them.
