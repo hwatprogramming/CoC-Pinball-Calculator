@@ -52,8 +52,16 @@ The best one, cause Claude can count every ball. Lower multiplier means more bal
 
 ## Waiting to be counted
 
-- **Another recorded run**, told 31 Dec 2026. The video isn't sent yet. It needs the file's path on my computer, not a copy in this repo. Multiplier,
-  pinballs and event not said yet. Take this out once it's a row below.
+- **Another recorded run, 31 Dec 2026, 1:16 to 1:27am.** Found on my phone and copied to my PC. Take this out once it's a row below.
+  - **Video:** `private-test/pinball-run-2026-12-31.mp4` (11 min, 620 MB, 720 × 1568). On my phone it's `Movies/XRecorder0/XRecorder_20261231_03.mp4`.
+    Make a 5 pictures a second copy first, that's enough for counting.
+  - **Event:** Fishing Contest, plus the can slot. Gold Rush hadn't opened yet.
+  - **Multiplier:** x20 till 6 pinballs were left, then trees, then x3, and x1 for the last one.
+  - **Pinballs:** the screen first shows 3,436, then I claimed Fishing Contest rewards. 4,126 at the first press, 0 at the end. More came in on the
+    way from the party and trees.
+  - **Rods:** 2,369 in the Fishing Contest lobby just before the first press. The bubble on the event's icon has the number after that.
+  - **Cans:** the total isn't shown, so count the slot. There are a few Radish Runs, and a party reward that pays 200 cans.
+  - [Claude only skimmed it to write this. Check these numbers while counting.]
 
 ## Full runs
 
@@ -92,6 +100,9 @@ When Gold Rush starts, I'll say how many cans my friend and I really have. Writt
 
 - **Mine should be what I had before this run, plus 8,846** (8,381 and the party's 465).
 - If I have more than that, cans are coming from somewhere nobody counted. If it's the same, nothing's missing.
+- **My cans once Gold Rush opened**, from my screenshots on 31 Dec: 13,461 at 8:26am, 13,221 at 8:27am, 9,444 at 8:42am. They go down cause I was
+  spending them, and I might have spent some before 8:26 too. The pictures are in `private-test/`, named `cans-2026-12-31-...`.
+- The 31 Dec run above came after this was written, so its cans are in there too. What I had before the 30 Dec run isn't written down anywhere.
 - For my friend, ask how many he had before, and if the Gold Drink Card was the 15k one (see "Before this log").
 
 ### Getting the recording on my laptop
