@@ -226,6 +226,9 @@ Where the balls landed, 822 shots. It's those five, plus 12 shots from the "3 PI
 - **27,000 from 13,000 pinballs at x150 is about 1 in 80.** It said 1 in 350 before, but that counted every ball by itself. When I hold the button, 2 balls
   in the card or star slot in one press pay double, and that makes big wins more likely. The average stays the same.
 - **It's the x150.** That's only about 87 balls, so one or two big wins decide everything. At x20 it never happened in 400,000 tries.
+- **He says he got gold cards, and those sway it the most.** A Gold Drink Card is 7,500 cans at x150, or 15,000 with 2 balls. 13,000 pinballs get at
+  least one about 6% of the time. The average is then about 16,500 cans, not 7,000, and 27,000 or more goes from under 1% to 9%. With a Radish Run too,
+  it's 36%. A gold card can also be candy or pinballs, and I don't know which kind his were.
 - **If he had more pinballs than he said:** 1 in 47 with 16,000, and 1 in 25 with 20,000. So that alone doesn't explain it, he was lucky too.
 - **Can't be settled** without a recording. This is as far as it goes.
 
