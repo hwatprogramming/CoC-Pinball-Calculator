@@ -214,9 +214,20 @@ Where the balls landed, 822 shots. It's those five, plus 12 shots from the "3 PI
 
 | Who | Pinballs | Multiplier | Got | Expected | Chance of that or more | Not known |
 |---|---|---|---|---|---|---|
-| My friend | 13,000 | x150 | 27,000 cans | 6,090 | about 1 in 350, or 1 in 200 with party | He said 4 radishes gave 15k, a gold card gave 9k, and the rest came from "here and there". It fits exactly if those two got mixed up: 4 radishes pay 60 × 150 = 9,000, and a Gold Drink Card with 2 balls pays 2 × 50 × 150 = 15,000. The last 3,000 is 20 can hits, about what's normal. Not checked with him |
+| My friend | 13,000 | x150 | 27,000 cans | 6,090 | about 1 in 80, if he held the button and got party rewards | He said 4 radishes gave 15k, a gold card gave 9k, and the rest came from "here and there". It fits exactly if those two got mixed up: 4 radishes pay 60 × 150 = 9,000, and a Gold Drink Card with 2 balls pays 2 × 50 × 150 = 15,000. The last 3,000 is 20 can hits, about what's normal. Not checked with him |
 | My friend, 31 Dec | not known | not known | 31,000 cans in total | - | - | Told to me after Gold Rush opened. It's 4,000 more than before, and I don't know if he spent more pinballs. On average 4,000 takes about 8,500 |
 | Me | about 500 | not known | 200+ rods, 40 of them from the party | 121 + 40 | about 7% at x5, close to 0% at x1 or x2 | The multiplier, and if I collected trees |
+
+### Why my friend got so many
+
+[Worked out by Claude, 31 Dec 2026. My words: "maybe he had more pb than he reported or he's just really lucky, I'll never know".]
+
+- **Not a source we missed, as far as I can tell.** My own two recorded runs have 269 cans at most that nobody can explain, out of 14,403.
+- **27,000 from 13,000 pinballs at x150 is about 1 in 80.** It said 1 in 350 before, but that counted every ball by itself. When I hold the button, 2 balls
+  in the card or star slot in one press pay double, and that makes big wins more likely. The average stays the same.
+- **It's the x150.** That's only about 87 balls, so one or two big wins decide everything. At x20 it never happened in 400,000 tries.
+- **If he had more pinballs than he said:** 1 in 47 with 16,000, and 1 in 25 with 20,000. So that alone doesn't explain it, he was lucky too.
+- **Can't be settled** without a recording. This is as far as it goes.
 
 ## How much it takes to tell
 
