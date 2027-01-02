@@ -19,6 +19,8 @@ the Tatari Party tiers, the other events, and pinballs needed for an amount. If 
   feature's file before changing it.
 - **Backlog**, [`doc/backlog.md`](doc/backlog.md): tasks past the nearest 3-4, and features I skipped.
 - **Reference**, [`doc/reference/`](doc/reference/README.md): check it before designing anything.
+- **Game facts shared by all my CoC repos** (when each event starts, when the day resets, good sites) are in my diary:
+  [`coc-game-notes.md`](../mAI-Diary/docs/coc-game-notes.md). Add new ones there, not here. [Only opens on my PC.]
 - **Odds go in one clearly marked table**, so I can change them myself when the game does. Mark which ones are guesses.
 - **Live at https://hwatprogramming.github.io/CoC-Pinball-Calculator/** (GitHub Pages, from `main`). Every push to `main` updates it in
   about a minute. [Since 30 Dec 2026] It's mainly for me, but the repo is public for this, so nothing private goes in here.
